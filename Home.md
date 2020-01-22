@@ -7,6 +7,5 @@ The goal of this project is to provide and easy and interactive way to learn to 
 Main features include:
 
 
-## Sprint #1:
 
 * Sprint Planning (with Goal)
