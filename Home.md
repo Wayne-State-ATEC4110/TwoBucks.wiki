@@ -8,4 +8,4 @@ Main features include:
 
 
 
-* Sprint Planning (with Goal)
+* [Sprint Planning (with Goal)](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-Planning-(with-Goal))
