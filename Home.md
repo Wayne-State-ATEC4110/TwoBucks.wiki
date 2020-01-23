@@ -5,7 +5,7 @@ This wiki describes information about our Two Bucks project.
 
 Main features include:
 
-
+Sprint #1:
 
 * [Sprint Planning (with Goal)](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-Planning-(with-Goal))
 * [User Stories and Tasks](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/User-Stories-and-Tasks)
