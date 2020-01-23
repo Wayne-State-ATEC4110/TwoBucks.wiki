@@ -17,3 +17,11 @@ Main features include:
 * [Sprint #1: Product Backlog](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Product-Backlog)
 
 **Sprint #2:**
+* [Sprint #2: Sprint Planning (with Goal)](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Sprint-Planning-(with-Goal))
+* [Sprint #2: User Stories and Tasks](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-User-Stories-and-Tasks)
+* [Sprint #2: Sprint Retrospective](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Sprint-Retrospective)
+* [Sprint #2: Daily Scrum Meetings per Meeting](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232-Daily-Scrum-Meetings-per-Meeting)
+* [Sprint #2: Software Architecture](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Software-Architecture)
+* [Sprint #2: Software Design](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Software-Design)
+* [Sprint #2: Unit Testing](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Unit-Testing)
+* [Sprint #1: Product Backlog](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Product-Backlog)
