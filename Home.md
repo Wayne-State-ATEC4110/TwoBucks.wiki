@@ -24,4 +24,4 @@ Main features include:
 * [Sprint #2: Software Architecture](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Software-Architecture)
 * [Sprint #2: Software Design](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Software-Design)
 * [Sprint #2: Unit Testing](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Unit-Testing)
-* [Sprint #1: Product Backlog](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Product-Backlog)
+* [Sprint #2: Product Backlog](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%232:-Product-Backlog)
