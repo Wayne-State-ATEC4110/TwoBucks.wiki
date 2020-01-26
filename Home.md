@@ -2,8 +2,6 @@
 
 ## Two Bucks
 
-Main features include:
-
 Two Bucks will allow users to enter their financial goals as well as their actual income and expenses on a weekly basis. It will then calculate and display the difference between the user’s goals and their actual performance. It will also compare their performance compared to the previous week to show areas that need to be improved. Additionally, it will award the user with a score and a rank to encourage engagement with the application and to build better spending and tracking habits.
 
 ## Sprints
