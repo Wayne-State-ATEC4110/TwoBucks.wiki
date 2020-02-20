@@ -1,1 +1,25 @@
-# Sprint #1: User Stories and Tasks
+# **Sprint #1: User Stories and Tasks**
+
+## **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) Tasks**
+* 
+
+## **[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3) Tasks**
+* 
+
+## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15) Tasks**
+* 
+
+## **[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
+* 
+
+## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) Tasks**
+* 
+
+## **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) Tasks**
+* 
+
+## **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) Tasks**
+* 
+
+## **[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) Tasks**
+* 
