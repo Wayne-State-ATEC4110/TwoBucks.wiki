@@ -1,17 +1,17 @@
 # **Sprint #1: Product Backlog**
 
 **Features implemented by Alex:**
-* US2. Create User Profile _(Time spent: )_
-* US3. Load User Profile _(Time spent: )_
+* [US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) _(Time spent: )_
+* [US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3) _(Time spent: )_
 
 **Features implemented by Mike:**
-* US15. Calculate Debt Interest _(Time spent: )_
+* [US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15) _(Time spent: )_
 * 
 
 **Features implemented by Sawyer:**
-* US1. Main Menu _(Time spent: )_
-* US9. Enter Weekly Expenses _(Time spent: )_
+* [US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) _(Time spent: )_
+* [US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) _(Time spent: )_
 
 **Features implemented by Frino:**
-* US7. Enter Financial Goals _(Time spent: 4 hours)_
-* US8. Enter Weekly Income _(Time spent: 4 hours)_
+* [US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) _(Time spent: 4 hours)_
+* [US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) _(Time spent: 4 hours)_
