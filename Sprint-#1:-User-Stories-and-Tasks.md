@@ -25,7 +25,7 @@
 * Error Handling if the user enters a negative number
 
 ## **[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) Tasks**
-** Create a function that takes care of all necessary operations
+* Create a function that takes care of all necessary operations
 * Truncate user entry to two decimal places
 * Error handling if the user enters anything other than a number
 * Error Handling if the user enters a negative number
