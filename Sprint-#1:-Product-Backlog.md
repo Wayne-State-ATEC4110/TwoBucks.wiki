@@ -21,3 +21,8 @@
 |[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | x / x | 3 | TBA | TBA | 
 |[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | x / x | 3 | TBA | TBA
 |[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | x / x | 3 | TBA | TBA
+|[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5) | x / x | 4 | TBA | TBA
+|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | x / x | 4 | TBA | TBA
+|[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | x / x | 4 | TBA | TBA
+|[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6) | x / x | 5 | TBA | TBA
+|[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) | x / x | 5 | TBA | TBA
