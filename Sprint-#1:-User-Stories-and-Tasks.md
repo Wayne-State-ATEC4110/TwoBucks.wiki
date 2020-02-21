@@ -7,10 +7,14 @@
 * 
 
 ## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) Tasks**
-* 
+* Receive user input for debt principal.
+* Receive user input for debt interest rate.
+* Calculate and display debt interest amount.
 
 ## **[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) Tasks**
-* 
+* Receive user input for monthly debt payment.
+* Calculate and display weeks until debt is paid off.
+* Calculate and display total interest paid and total cost.
 
 ## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) Tasks**
 * 
