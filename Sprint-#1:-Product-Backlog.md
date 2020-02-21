@@ -1,9 +1,9 @@
 # **Sprint #1: Product Backlog**
 
-| US# | Story | Estimation / Actual | Priority | Sprint | Developer | Status |
-| --- | ---   | ---                 | ---      | ---    | ---       | ---    |
-|  1  | [Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) | x / 2 | 1  |  1  | Sawyer | Done
-
+| User Story | Estimation / Actual | Priority | Sprint | Developer | Status |
+| ---   | ---                 | ---      | ---    | ---       | ---    |
+| [US.1 Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) | x / 2 | 1  |  1  | Sawyer | Done |
+| [US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) | x / x | 1 | 1 | Alex | Done |
 
 **Features implemented by Alex:**
 * [US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) _(Time spent: )_
