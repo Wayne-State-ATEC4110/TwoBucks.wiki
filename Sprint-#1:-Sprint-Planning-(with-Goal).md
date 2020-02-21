@@ -33,3 +33,16 @@
 * User enters a non-negative numerical value
 * User receives a message stating that their entry has been saved 
 * User is prompted for reentry when and incorrect value is entered
+
+**[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
+* User enters debt principal amount.
+* User enters debt interest rate.
+* Application calculates monthly amount paid in interest.
+* Application displays debt information. 
+
+**[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10)**
+* The user enters a monthly payment amount.
+* Application calculates weeks until debt will be paid down.
+* Application calculates and total amount paid in interest.
+* Application calculates total of principal and interest paid.
+* Application displays debt information.
