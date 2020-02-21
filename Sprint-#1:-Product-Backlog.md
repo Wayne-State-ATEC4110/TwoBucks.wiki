@@ -11,4 +11,4 @@
 |[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) | x / 3 | 4 | 1 | Mike | Done|
 |[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) | x / 2 | 4 | 1 | Mike | Done |
 |[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | x / x | 1 | TBA | TBA |
-|US11. Calculate Week vs Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | x / x | 1 | TBA | TBA
+|[US11. Calculate Week vs Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | x / x | 1 | TBA | TBA
