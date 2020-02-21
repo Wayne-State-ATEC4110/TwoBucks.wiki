@@ -16,9 +16,13 @@ The design pattern used for all features in this project will be the Factory des
 
 ## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
 ### SOLID principles used:
+* Single Responsibility Principle (SRP) - DebtCalculator class has one main purpose and is either used or not used (not possible to use it for any of it's sub-functions)
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
 ## **[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10)**
 ### SOLID principles used:
+* Single Responsibility Principle (SRP) - DebtCalculator class has one main purpose and is either used or not used (not possible to use it for any of it's sub-functions)
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
 ## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
 ### SOLID principles used:
