@@ -12,6 +12,7 @@
 
 
 ## **Section #4 - Architecture style**
+* Pipe and Filter?
 
 
 ## **Section #5 - Alternate architecture style**
