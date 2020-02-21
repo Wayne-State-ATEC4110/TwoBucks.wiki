@@ -28,10 +28,10 @@ Two Bucks is a financial tracking application that accepts user input for financ
 * [Sprint #1: User Stories and Tasks](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%231:-User-Stories-and-Tasks)
 * [Sprint #1: Sprint Retrospective](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%231:-Sprint-Retrospective)
 * [Sprint #1: Daily Scrum Meetings per Meeting](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%231:-Daily-Scrum-Meetings-per-meeting)
-* [Sprint #1: Software Architecture](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Software-Architecture)
-* [Sprint #1: Software Design](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Software-Design)
-* [Sprint #1: Unit Testing](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Unit-Test)
-* [Sprint #1: Product Backlog](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Product-Backlog)
+* [Sprint #1: Software Architecture](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%231---Software-Architecture)
+* [Sprint #1: Software Design](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%231:-Software-Design)
+* [Sprint #1: Unit Testing](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%231:-Unit-Testing)
+* [Sprint #1: Product Backlog](https://github.com/Wayne-State-ATEC4110/TwoBucks/wiki/Sprint-%231:-Product-Backlog)
 
 **Sprint #2:**
 
