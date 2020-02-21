@@ -34,10 +34,10 @@
 **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15)**
 
 **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
-
+* A user cannot view their debt information without first entering valid data for all fields (debt principal, debt interest rate)
 
 **[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10)**
-
+* A user cannot view the time in weeks, the amount paid in interest, or the amount paid in total without first entering valid data for all fields (monthly payment amount)
 
 
 
