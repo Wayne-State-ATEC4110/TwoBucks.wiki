@@ -6,9 +6,13 @@ The design pattern used for all features in this project will be the Factory des
 
 ## **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
 ### SOLID principles used:
+* Single Responsibility Principle (SRP) - only responsibility is to create a user profile
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
 ## **[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
 ### SOLID principles used:
+* Single Responsibility Principle (SRP) - only responsibility is to load the User's profile
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
 ## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
 ### SOLID principles used:
