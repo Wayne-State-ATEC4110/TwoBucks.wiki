@@ -14,3 +14,4 @@
 * Plan to complete project early so there is ample time for review and revision
 * Ask professor whenever clarification for a requirement is needed
 * Consistently update wiki page
+* Push to Git weekly
