@@ -7,8 +7,10 @@
 * Error handling must be taken into consideration
 
 ## ** Sprint Backlog**
+*
 
 ## ** Acceptance Criteria**
+*
 
 ## **Individual Tasks**
 * User class
@@ -19,8 +21,3 @@
 * Enter financial goals feature
 * Enter weekly expenses features
 * Debt calculator
-
-## **Roadmap/Focus Details**
-
-
-
