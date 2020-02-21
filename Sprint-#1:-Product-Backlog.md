@@ -12,8 +12,8 @@
 |[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) | x / 2 | 4 | 1 | Mike | Done |
 
 **Features implemented by Alex:**
-* [US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) _(Time spent: )_
-* [US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3) _(Time spent: )_
+* [US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) _(Time spent: 3 hours)_
+* [US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3) _(Time spent: 6 hours)_
 
 **Features implemented by Mike:**
 * [US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) _(Time spent: 3 hours)_
