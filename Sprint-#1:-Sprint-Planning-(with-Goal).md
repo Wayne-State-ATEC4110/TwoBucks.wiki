@@ -19,7 +19,7 @@
 |[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) | 1 / 2 | 4 |Mike | Done |
 
 ## **Acceptance Criteria**
-
+todo
 
 
 
