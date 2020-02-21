@@ -18,7 +18,7 @@
 
 ## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) Tasks**
 * Create a menu that provides access to all necessary user interactions
-
+* Receive user input for traversing main menu
 
 ## **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) Tasks**
 * Receive user input for the user's weekly expenses
