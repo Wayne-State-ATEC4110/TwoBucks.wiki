@@ -6,11 +6,11 @@
 * Clear naming of functions and variables so that peer reviewers can understand code
 * Error handling must be taken into consideration
 
-## ** Sprint Backlog**
-*
+## **Sprint Backlog**
 
-## ** Acceptance Criteria**
-*
+
+## **Acceptance Criteria**
+
 
 ## **Individual Tasks**
 * User class
