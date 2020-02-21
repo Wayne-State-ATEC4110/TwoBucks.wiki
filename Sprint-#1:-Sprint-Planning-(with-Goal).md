@@ -24,6 +24,12 @@ todo
 
 
 ## **Individual Tasks**
+**[US.1 Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
+
+**[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
+
+**[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
+
 **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 * User enters a non-negative numerical value
 * User receives a message stating that their entry has been saved 
@@ -33,6 +39,8 @@ todo
 * User enters a non-negative numerical value
 * User receives a message stating that their entry has been saved 
 * User is prompted for reentry when and incorrect value is entered
+
+**[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15)**
 
 **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
 * User enters debt principal amount.
