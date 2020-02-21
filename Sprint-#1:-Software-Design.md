@@ -24,6 +24,10 @@ The design pattern used for all features in this project will be the Factory des
 
 ## **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 ### SOLID principles used:
+* Single Responsibility Principle (SRP) - only responsibility is to record the user's anticipated saving/spending amount
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
 ## **[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 ### SOLID principles used:
+* Single Responsibility Principle (SRP) - only responsibility is to record the user's weekly income
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
