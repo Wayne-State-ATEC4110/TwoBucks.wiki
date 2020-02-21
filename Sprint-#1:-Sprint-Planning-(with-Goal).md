@@ -26,10 +26,14 @@
 **[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
 
 **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
+* User enters a non-negative numerical value
+* User receives a message stating that their entry has been saved 
+* User is prompted for reentry when and incorrect value is entered
 
-
-**[US8. Enter Weekly Income Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
-
+**[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
+* User enters a non-negative numerical value
+* User receives a message stating that their entry has been saved 
+* User is prompted for reentry when and incorrect value is entered
 
 **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15)**
 
@@ -49,14 +53,18 @@
 **[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
 
 **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
-* User enters a non-negative numerical value
-* User receives a message stating that their entry has been saved 
-* User is prompted for reentry when and incorrect value is entered
+* User enters their weekly income
+* Confirmation that entry for weekly income has been saved
+* Error message when user enters an invalid entry
+* Prompt for reentry when entry is invalid
 
-**[US8. Enter Weekly Income Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
-* User enters a non-negative numerical value
-* User receives a message stating that their entry has been saved 
-* User is prompted for reentry when and incorrect value is entered
+**[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
+* User enters the amount they would like to save
+* Confirmation that entry for save amount has been saved
+* User enter the amount they would like to spend
+* Confirmation that entry for spend amount has been saved
+* Error message when user enters an invalid entry
+* Prompt for reentry when entry is invalid
 
 **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15)**
 
