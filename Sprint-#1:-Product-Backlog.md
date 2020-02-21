@@ -9,8 +9,8 @@
 * [US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) _(Time spent: 1 hour)_
 
 **Features implemented by Sawyer:**
-* [US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) _(Time spent: )_
-* [US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) _(Time spent: )_
+* [US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) _(Time spent: 2 hours)_
+* [US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) _(Time spent: 2 hours)_
 
 **Features implemented by Frino:**
 * [US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) _(Time spent: 4 hours)_
