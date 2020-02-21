@@ -1,5 +1,10 @@
 # **Sprint #1: Product Backlog**
 
+| US# | Story | Estimation / Actual | Priority | Sprint | Developer |
+| --- | ---   | ---                 | ---      | ---    | ---       |
+|  1  | storyname | 1 / 2 | 1  |  1  | developer
+
+
 **Features implemented by Alex:**
 * [US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) _(Time spent: )_
 * [US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3) _(Time spent: )_
