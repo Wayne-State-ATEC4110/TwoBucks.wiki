@@ -3,7 +3,7 @@
 ## **What went well**
 * The team was proactive about splitting up project tasks
 * Each member delivered on their assigned tasks
-
+* Team communicated effectively
 
 ## **What could be improved**
 * Progress tracking
