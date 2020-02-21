@@ -17,10 +17,13 @@
 * Calculate and display total interest paid and total cost.
 
 ## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) Tasks**
-* 
+* Create a menu that provides access to all necessary user interactions
+
 
 ## **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) Tasks**
-* 
+* Receive user input for the user's weekly expenses
+* Create a function that takes care of all necessary operations
+* Error Handling if the user enters a negative number
 
 ## **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) Tasks**
 * Create a function that takes care of all necessary operations
