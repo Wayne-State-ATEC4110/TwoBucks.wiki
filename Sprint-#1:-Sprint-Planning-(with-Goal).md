@@ -16,6 +16,7 @@
 |[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/14) | 3 / 4 | 1 | Frino | Done |
 |[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15) | x / 2 | 1 | Sawyer|Done|
 |[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) | 4 / 3 | 4 | Mike | Done|
+|[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) | 1 / 2 | 4 |Mike | Done |
 
 ## **Acceptance Criteria**
 
