@@ -18,5 +18,5 @@
 * Maintain SOLID design principles
 
 ## **Sprint Goal**
-* To implement the above features effectively with synchronization to deliver a working beta application
+* To implement the above features effectively with synchronization to deliver a working demo application
 
