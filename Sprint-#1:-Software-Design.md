@@ -3,6 +3,7 @@
 ## **Design pattern:**
 The design pattern used for all features in this project will be the Factory design pattern. Since the user is the key class that will always be unique depending on the variation of its relational classes, we have chosen to use this method. The main class will serve as as interface for creating objects and calling functions defined in relative classes.
 
+Additionally, the DebtCalculator class uses the Private Class Data design pattern so that it's functionality and local variables cannot be called or altered from an outside scope.
 
 ## **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
 ### SOLID principles used:
