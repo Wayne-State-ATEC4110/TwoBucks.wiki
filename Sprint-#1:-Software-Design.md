@@ -5,6 +5,10 @@ The design pattern used for all features in this project will be the Factory des
 
 Additionally, the DebtCalculator class uses the Private Class Data design pattern so that it's functionality and local variables cannot be called or altered from an outside scope.
 
+## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
+### SOLID principles used:
+
+
 ## **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
 ### SOLID principles used:
 * Single Responsibility Principle (SRP) - only responsibility is to create a user profile
@@ -15,22 +19,6 @@ Additionally, the DebtCalculator class uses the Private Class Data design patter
 * Single Responsibility Principle (SRP) - only responsibility is to load the User's profile
 * Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
-## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
-### SOLID principles used:
-* Single Responsibility Principle (SRP) - DebtCalculator class has one main purpose and is either used or not used (not possible to use it for any of it's sub-functions)
-* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
-
-## **[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10)**
-### SOLID principles used:
-* Single Responsibility Principle (SRP) - DebtCalculator class has one main purpose and is either used or not used (not possible to use it for any of it's sub-functions)
-* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
-
-## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
-### SOLID principles used:
-
-## **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
-### SOLID principles used:
-
 ## **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 ### SOLID principles used:
 * Single Responsibility Principle (SRP) - only responsibility is to record the user's anticipated saving/spending amount
@@ -39,4 +27,17 @@ Additionally, the DebtCalculator class uses the Private Class Data design patter
 ## **[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 ### SOLID principles used:
 * Single Responsibility Principle (SRP) - only responsibility is to record the user's weekly income
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
+
+## **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
+### SOLID principles used:
+
+## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
+### SOLID principles used:
+* Single Responsibility Principle (SRP) - DebtCalculator class has one main purpose and is either used or not used (not possible to use it for any of it's sub-functions)
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
+
+## **[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10)**
+### SOLID principles used:
+* Single Responsibility Principle (SRP) - DebtCalculator class has one main purpose and is either used or not used (not possible to use it for any of it's sub-functions)
 * Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
