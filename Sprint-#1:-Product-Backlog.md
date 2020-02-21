@@ -6,7 +6,7 @@
 
 **Features implemented by Mike:**
 * [US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) _(Time spent: 3 hours)_
-* [US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) _(Time spent: 2 hours)_
+* [US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) _(Time spent: 1 hour)_
 
 **Features implemented by Sawyer:**
 * [US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) _(Time spent: )_
