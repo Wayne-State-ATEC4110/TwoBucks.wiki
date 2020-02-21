@@ -20,6 +20,10 @@
 
 ## **Acceptance Criteria**
 
+
+
+
+## **Individual Tasks**
 **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 * User enters a non-negative numerical value
 * User receives a message stating that their entry has been saved 
@@ -29,14 +33,3 @@
 * User enters a non-negative numerical value
 * User receives a message stating that their entry has been saved 
 * User is prompted for reentry when and incorrect value is entered
-
-
-## **Individual Tasks**
-* User class
-* Create user profile feature
-* Load user profile feature 
-* Main menu
-* Enter weekly income feature
-* Enter financial goals feature
-* Enter weekly expenses features
-* Debt calculator
