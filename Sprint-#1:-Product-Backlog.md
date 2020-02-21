@@ -18,3 +18,6 @@
 |[US20. Display Results of Current Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) | x / x | 1 | TBA | TBA
 |[US21. Display Results of Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | x / x | 1 | TBA | TBA
 |[US22. Display Results of Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | x / x | 1 | TBA | TBA
+|[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | x / x | 3 | TBA | TBA | 
+|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | x / x | 3 | TBA | TBA
+|[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | x / x | 3 | TBA | TBA
