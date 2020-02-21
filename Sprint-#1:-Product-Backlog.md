@@ -1,8 +1,8 @@
 # **Sprint #1: Product Backlog**
 
-| US# | Story | Estimation / Actual | Priority | Sprint | Developer |
-| --- | ---   | ---                 | ---      | ---    | ---       |
-|  1  | storyname | 1 / 2 | 1  |  1  | developer
+| US# | Story | Estimation / Actual | Priority | Sprint | Developer | Status |
+| --- | ---   | ---                 | ---      | ---    | ---       | ---    |
+|  1  | [Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) | x / 2 | 1  |  1  | Sawyer | Done
 
 
 **Features implemented by Alex:**
