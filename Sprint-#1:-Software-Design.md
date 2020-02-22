@@ -7,7 +7,8 @@ Additionally, the DebtCalculator class uses the Private Class Data design patter
 
 ## **[US1. Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
 ### SOLID principles used:
-
+* Single Responsibility Principle (SRP) - only responsibility is to send the user to their intended option
+* Interface Segregation Principle (ISP) - one main menu interface leads to smaller specific interfaces.
 
 ## **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
 ### SOLID principles used:
