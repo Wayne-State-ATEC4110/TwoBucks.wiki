@@ -20,7 +20,9 @@
 
 
 ## **Section #5 - Alternate architecture style**
-* Microservices?
+* Microservices
+   * As our system is highly modular, it would have been possible to create each sub-system as it's own complete stand-alone service. An advantage to this style would have been that individual systems could function even if the system as a whole was not operational. A disadvantage would be that it would be more difficult to program and would have required more maintenance in future sprints.
 
-* Model-View-Controller?
+* Model-View-Controller
+   * As our system allows the user to change many of their inputs after the initial selection, a MVC style would have been beneficial for allowing multiple interpretations of the data at once. However, it would have also made the code base more complex.
 
