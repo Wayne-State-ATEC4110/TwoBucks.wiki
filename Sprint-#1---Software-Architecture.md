@@ -4,7 +4,7 @@
 
 
 ## **Section #2 - Components**
-* Class DebtCalculator will contain functions to receive user input for debt principal, debt interest rate, and monthly payment amount. It will also calculate the monthly debt interest amount and the weeks until the debt will be paid at the given monthly payment amount. All of it's functions are called from the local DebtCalulatorMain with all other functions and methods being private to the outside scope.
+* Class DebtCalculator will contain functions to receive user input for debt principal, debt interest rate, and monthly payment amount. It will also calculate the monthly debt interest amount and the weeks until the debt will be paid at the given monthly payment amount. All of it's functions are called from the local public DebtCalulatorMain() function, with all other functions and methods being private to the outside scope.
 
 
 * Class EnterFinancialGoals will contain a function called enterGoals() which will be called in the main function to allow the user to enter their financial goals. Saving amount will be stored in variable saveAmt and spending amount will be stored in variable spendAmt
