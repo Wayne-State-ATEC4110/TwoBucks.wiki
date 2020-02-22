@@ -89,6 +89,12 @@
 * Prompt for reentry when entry is invalid
 
 **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15)**
+* User enters the amount they would like to save
+* Confirmation that entry for save amount has been saved
+* User enter the amount they would like to spend
+* Confirmation that entry for spend amount has been saved
+* Error message when user enters an invalid entry
+* Prompt for reentry when entry is invalid
 
 **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
 * User enters debt principal amount.
