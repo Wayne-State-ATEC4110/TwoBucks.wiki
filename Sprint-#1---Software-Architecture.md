@@ -9,7 +9,7 @@
 
 * Class EnterFinancialGoals will contain a function called enterGoals() which will be called in the main function to allow the user to enter their financial goals. Saving amount will be stored in variable saveAmt and spending amount will be stored in variable spendAmt
 * Class EnterWeeklyIncome will contain a function called enterIncome() which will be called in the main function to allow the user to enter their weekly income and store it in variable weeklyIncome
-
+* Class EnterWeeklyExpense will contain a function called setUserExpenses() which will be called in the main function to allow the user to enter their weekly expenses and store it in variable userExpenses
 
 ## **Section #3 - Use case diagram**
 
