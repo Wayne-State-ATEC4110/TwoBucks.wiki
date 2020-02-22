@@ -13,7 +13,7 @@
 
 * Class LoadUserProfile will contain a function to receive user input for a first and last name to load profile information. It call the loadFile function from the FileManagement class and load the user information if the profile is found. Otherwise the user will receive a message that the profile does not exist. 
 
-* Class CreateUserProfile will contain a function to receive user input for a first and last name to load profile information. It call the loadFile function from the FileManagement class and load the user information if the profile is found. Otherwise the user will receive a message that the profile does not exist. 
+* Class CreateUserProfile will contain a function to receive user input for a first name, last name, and email address to create a new profile. Information is stored in a list array which is saved in a text file using the saveFile function from the FilManagement class. 
 
 * Class DebtCalculator will contain functions to receive user input for debt principal, debt interest rate, and monthly payment amount. It will also calculate the monthly debt interest amount and the weeks until the debt will be paid at the given monthly payment amount. All of it's functions are called from the local public DebtCalulatorMain() function, with all other functions and methods being private to the outside scope.
 
