@@ -5,7 +5,7 @@
 
 ## **Section #2 - Components**
 * Class Main will handle taking the user to their designated interfaces from the beginning to the end of the application. Using the createUser and loadUser functions from the CreateUserProfile and LoadUserProfile classes for handling the profile and then prompting the user with showOption, selectOption and getOption functions from the menu class for guiding the user to their respective interface. 
-* Class Menu will contain functions to create a list of options, showing options and selecting options. This class has the choice variable for the user input and the option variable to take the user to their respective feature.
+* Class Menu will contain an arraylist to create a list of options along with a function called showOptions to show the user this list of options and then another function called selectOption that uses the variable choice for the user input. Along with this includes a variable called option for sending the user into whatever interface they selected.
 * Class User will contain the main class that will be utilized with other classes and functions in the application. It contains several variables such as first name, last name, email, expenses, income, and goals. Each variable will have getter and setter methods. For the convenience of saving, the toString method is overridden to accommodate a save function in the createUserProfileClass.
 
 * Class FileManagement will handle all loading and saving operations in the application. It will contain a function saveFile to save user information to a txt file and loadFile which will load user information from a txt file. 
