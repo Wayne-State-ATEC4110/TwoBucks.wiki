@@ -71,8 +71,18 @@
 **[US.1 Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
 
 **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
+* User enters their first name
+* User enters their last name
+* User enters their email
+* Confirmation that their profile was successfully created
+* Error message when a user enters an invalid entry
+* Prompt user for reentry when entry is invalid
 
 **[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
+* User enters their first and last name
+* Confirmation that profile has been successfully loaded
+* Error message for improper input or profile not found
+* Prompt user for reentry or to create a new profile
 
 **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 * User enters their weekly income
