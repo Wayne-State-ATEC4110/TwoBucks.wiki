@@ -22,7 +22,7 @@
 * Class EnterWeeklyExpense will contain a function called setUserExpenses() which will be called in the main function to allow the user to enter their weekly expenses and store it in variable userExpenses
 
 ## **Section #3 - Use case diagram**
-
+![](https://github.com/Wayne-State-ATEC4110/TwoBucks/blob/mike2/useCaseMainImage.PNG)
 
 ## **Section #4 - Architecture style**
 * Pipe and Filter
