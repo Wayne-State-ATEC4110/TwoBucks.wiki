@@ -1,7 +1,7 @@
 # **Sprint #1 - Software Architecture**
 
 ## **Section #1 - Software architecture diagram**
-
+![](https://github.com/Wayne-State-ATEC4110/TwoBucks/blob/mike2/sequenceDiagramSprint1.png)
 
 ## **Section #2 - Components**
 * Class DebtCalculator will contain functions to receive user input for debt principal, debt interest rate, and monthly payment amount. It will also calculate the monthly debt interest amount and the weeks until the debt will be paid at the given monthly payment amount. All of it's functions are called from the local public DebtCalulatorMain() function, with all other functions and methods being private to the outside scope.
