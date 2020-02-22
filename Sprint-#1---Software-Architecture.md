@@ -12,7 +12,8 @@
 
 
 ## **Section #4 - Architecture style**
-* Pipe and Filter?
+* Pipe and Filter
+  * We have chosen the Pipe and Filter architecture style because this application's structure is organized so that each processing component, or class that is introduced, carries out one type of data transformation or function. Since the features of this applications perform their actions in separate stages to generate relative outputs pertaining to the user's profile, this style of architecture seems to be the most fit. The adding of features also becomes simple with this architecture style.
 
 
 ## **Section #5 - Alternate architecture style**
