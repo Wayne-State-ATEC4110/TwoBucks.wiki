@@ -9,7 +9,9 @@
 
 * Class User will contain the main class that will be utilized with other classes and functions in the application. It contains several variables such as first name, last name, email, expenses, income, and goals. Each variable will have getter and setter methods. For the convenience of saving, the toString method is overridden to accommodate a save function in the createUserProfileClass.
 
-* Class FileManagement will handle all loading and saving operations in the application. 
+* Class FileManagement will handle all loading and saving operations in the application. It will contain a function saveFile to save user information to a txt file and loadFile which will load user information from a txt file. 
+
+* Class LoadUser will 
 
 * Class DebtCalculator will contain functions to receive user input for debt principal, debt interest rate, and monthly payment amount. It will also calculate the monthly debt interest amount and the weeks until the debt will be paid at the given monthly payment amount. All of it's functions are called from the local public DebtCalulatorMain() function, with all other functions and methods being private to the outside scope.
 
