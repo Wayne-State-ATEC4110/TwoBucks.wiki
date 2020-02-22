@@ -4,7 +4,7 @@
 ![](https://github.com/Wayne-State-ATEC4110/TwoBucks/blob/mike2/sequenceDiagramSprint1.png)
 
 ## **Section #2 - Components**
-* Class Main will handle taking the user to their designated interfaces from the beginning to the end of the application. Using the CreateUserProfile and LoadUserProfile functions for handling the profile and then prompting the user with showOption, selectOption and getOption functions from the menu class for guiding the user to their respective interface. 
+* Class Main will handle taking the user to their designated interfaces from the beginning to the end of the application. Using the createUser and loadUser functions from the CreateUserProfile and LoadUserProfile classes for handling the profile and then prompting the user with showOption, selectOption and getOption functions from the menu class for guiding the user to their respective interface. 
 * Class Menu will contain functions to create a list of options, showing options and selecting options. This class has the choice variable for the user input and the option variable to take the user to their respective feature.
 * Class User will contain the main class that will be utilized with other classes and functions in the application. It contains several variables such as first name, last name, email, expenses, income, and goals. Each variable will have getter and setter methods. For the convenience of saving, the toString method is overridden to accommodate a save function in the createUserProfileClass.
 
