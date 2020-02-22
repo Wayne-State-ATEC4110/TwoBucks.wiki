@@ -1,10 +1,17 @@
 # **Sprint #1: User Stories and Tasks**
 
 ## **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) Tasks**
-* 
+* Receive user input for user first name
+* Receive user input for user last name
+* Receive user input for user email
+* Create new user profile
 
 ## **[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3) Tasks**
-* 
+* Receive user input for user first name
+* Receive user input for user last name
+* Search for user profile with matching name
+* If user name found, load profile
+* Else display user not found message
 
 ## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) Tasks**
 * Receive user input for debt principal.
