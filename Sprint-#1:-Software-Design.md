@@ -31,6 +31,8 @@ Additionally, the DebtCalculator class uses the Private Class Data design patter
 
 ## **[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
 ### SOLID principles used:
+* Single Responsibility Principle (SRP) - only responsibility is to record the user's weekly expense
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
 ## **[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
 ### SOLID principles used:
