@@ -24,8 +24,25 @@
 * User is prompted for reentry when an incorrect value is entered
 
 **[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
+* User is prompted to enter string value for fist name
+* User enters a string value
+* User is prompted for reentry when an incorrect value is entered
+* User is prompted to enter string value for last name
+* User enters a string value
+* User is prompted for reentry when an incorrect value is entered
+* User is prompted to enter string value for email
+* User enters a string value
+* User is prompted for reentry when an incorrect value is entered
+* User receives a message greeting them by name and stating that their entry has been saved 
 
 **[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
+* User is prompted to enter string value for fist name
+* User enters a string value
+* User is prompted for reentry when an incorrect value is entered
+* User is prompted to enter string value for last name
+* User enters a string value
+* User is prompted for reentry when an incorrect value is entered
+* If the user profile exists, user receives a message confirming their profile has been loaded.
 
 **[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 * User enters a non-negative numerical value
