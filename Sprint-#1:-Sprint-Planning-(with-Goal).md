@@ -71,6 +71,7 @@
 **[US.1 Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
 * User enters their option
 * Brings user to whichever interface they've selected
+* Confirmation when an option is successfully selected
 * Error message when user enters an invalid entry
 * Prompt for reentry when entry is invalid
 
