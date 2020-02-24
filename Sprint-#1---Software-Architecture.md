@@ -1,6 +1,11 @@
 # **Sprint #1 - Software Architecture**
 
 ## **Section #1 - Software architecture diagram**
+
+**Class Diagram**
+![](TwoBucks/classDiagramImage.PNG)
+
+**Sequence Diagram**
 ![](https://github.com/Wayne-State-ATEC4110/TwoBucks/blob/mike2/sequenceDiagramSprint1.png)
 
 ## **Section #2 - Components**
