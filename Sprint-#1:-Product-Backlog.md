@@ -1,4 +1,4 @@
-# **Sprint #1: Product Backlog**
+# **Sprint #2: Product Backlog**
 
 | User Story | Estimation / Actual | Priority | Sprint | Developer | Status |
 | ---   | ---                 | ---      | ---    | ---       | ---    |
