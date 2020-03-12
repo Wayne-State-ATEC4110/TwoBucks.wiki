@@ -5,6 +5,7 @@
 * Implement the individual tasks listed below effectively with synchronization to deliver a working demo application
 * Clear naming of functions and variables so that peer reviewers can understand code
 * Error handling must be taken into consideration
+* Ensure Sprint 2 features work smoothly with implemented Sprint 1 features
 
 ## **Sprint Backlog**
 | User Story | Estimation / Actual | Priority | Developer | Status |
