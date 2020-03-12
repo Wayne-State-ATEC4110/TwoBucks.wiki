@@ -19,52 +19,29 @@
 |[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | TBA | 1 | 2 | Frino | Development|
 
 ## **Acceptance Criteria**
-**[US.1 Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
-* User enters a non-negative numerical value
-* User is prompted for reentry when an incorrect value is entered
+**[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
+* 
 
-**[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
-* User is prompted to enter string value for fist name
-* User enters a string value
-* User is prompted for reentry when an incorrect value is entered
-* User is prompted to enter string value for last name
-* User enters a string value
-* User is prompted for reentry when an incorrect value is entered
-* User is prompted to enter string value for email
-* User enters a string value
-* User is prompted for reentry when an incorrect value is entered
-* User receives a message greeting them by name and stating that their entry has been saved 
+**[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
+* 
 
-**[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
-* User is prompted to enter string value for fist name
-* User enters a string value
-* User is prompted for reentry when an incorrect value is entered
-* User is prompted to enter string value for last name
-* User enters a string value
-* User is prompted for reentry when an incorrect value is entered
-* If the user profile exists, user receives a message confirming their profile has been loaded.
+**[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
+* 
 
-**[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
-* User enters a non-negative numerical value
-* User receives a message stating that their entry has been saved 
-* User is prompted for reentry when an incorrect value is entered
+**[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)**
+*
+ 
+**[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
+* 
 
-**[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
-* User enters a non-negative numerical value
-* User receives a message stating that their entry has been saved 
-* User is prompted for reentry when an incorrect value is entered
+**[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
+* 
 
-**[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15)**
-* User enters a non-negative numerical value
-* User receives a message stating that their entry has been saved 
-* User is prompted for reentry when an incorrect value is entered
+**[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
+* 
 
-**[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
-* A user cannot view their debt information without first entering valid data for all fields (debt principal, debt interest rate)
-
-**[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10)**
-* A user cannot view the time in weeks, the amount paid in interest, or the amount paid in total without first entering valid data for all fields (debt principal, debt interest rate, monthly payment amount)
-
+**[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
+* 
 
 
 ## **Individual Tasks**
