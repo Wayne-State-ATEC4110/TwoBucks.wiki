@@ -10,14 +10,14 @@
 |[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15) | 1 / 2 | 1 | 1 | Sawyer|Done|
 |[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) | 4 / 3 | 4 | 1 | Mike | Done|
 |[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) | 1 / 2 | 4 | 1 | Mike | Done |
-|[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | TBA| 1 | 2 | Frino | Unassigned |
-|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | TBA| 1 | 2 | Alex | Unassigned |
-|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | TBA | 1 | 2 | Sawyer | Unassigned |
-|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | TBA | 1 | 2 | Sawyer | Unassigned |
-|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 | 2 | Alex | Unassigned |
-|[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | TBA | 1 | 2 | Mike | Unassigned |
-|[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | TBA | 1 | 2 | Mike | Unassigned |
-|[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | TBA | 1 | 2 | Frino | Unassigned |
+|[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | TBA| 1 | 2 | Frino | Development |
+|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | TBA| 1 | 2 | Alex | Development|
+|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | TBA | 1 | 2 | Sawyer | Development|
+|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | TBA | 1 | 2 | Sawyer | Development|
+|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 | 2 | Alex | Development|
+|[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | TBA | 1 | 2 | Mike | Development|
+|[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | TBA | 1 | 2 | Mike | Development|
+|[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | TBA | 1 | 2 | Frino | Development|
 |[US.4 Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | TBA | 3 | TBA | TBA | Unassigned |
 |[US12. Calculate Week vs Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | TBA | 3 | TBA | TBA | Unassigned |
 |[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | TBA | 3 | TBA | TBA | Unassigned |
