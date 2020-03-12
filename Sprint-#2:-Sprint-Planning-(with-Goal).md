@@ -53,58 +53,34 @@
 
 
 ## **Individual Tasks**
-**[US.1 Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1)**
-* User enters their option
-* Brings user to whichever interface they've selected
-* Confirmation when an option is successfully selected
-* Error message when user enters an invalid entry
-* Prompt for reentry when entry is invalid
+**[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
 
-**[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2)**
-* User enters their first name
-* User enters their last name
-* User enters their email
-* Confirmation that their profile was successfully created
-* Error message when a user enters an invalid entry
-* Prompt user for reentry when entry is invalid
+* 
 
-**[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3)**
-* User enters their first and last name
-* Confirmation that profile has been successfully loaded
-* Error message for improper input or profile not found
-* Prompt user for reentry or to create a new profile
+**[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 
-**[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
-* User enters their weekly income
-* Confirmation that entry for weekly income has been saved
-* Error message when user enters an invalid entry
-* Prompt for reentry when entry is invalid
+* 
 
-**[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
-* User enters the amount they would like to save
-* Confirmation that entry for save amount has been saved
-* User enter the amount they would like to spend
-* Confirmation that entry for spend amount has been saved
-* Error message when user enters an invalid entry
-* Prompt for reentry when entry is invalid
+**[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 
-**[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15)**
-* User enters the amount they would like to save
-* Confirmation that entry for save amount has been saved
-* User enter the amount they would like to spend
-* Confirmation that entry for spend amount has been saved
-* Error message when user enters an invalid entry
-* Prompt for reentry when entry is invalid
+* 
 
-**[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9)**
-* User enters debt principal amount.
-* User enters debt interest rate.
-* Application calculates monthly amount paid in interest.
-* Application displays debt information. 
+**[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)**
 
-**[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10)**
-* The user enters a monthly payment amount.
-* Application calculates weeks until debt will be paid down.
-* Application calculates and total amount paid in interest.
-* Application calculates total of principal and interest paid.
-* Application displays debt information.
+*
+ 
+**[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
+
+* 
+
+**[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
+
+* 
+
+**[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
+
+* 
+
+**[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
+
+* 
