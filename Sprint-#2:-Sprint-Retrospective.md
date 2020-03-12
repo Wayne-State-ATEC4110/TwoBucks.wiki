@@ -6,5 +6,5 @@
 ## **What could be improved**
 * 
 
-## **Action items for improvement in Sprint #2**
+## **Action items for improvement in Sprint #3**
 * 
