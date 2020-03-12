@@ -9,14 +9,14 @@
 ## **Sprint Backlog**
 | User Story | Estimation / Actual | Priority | Developer | Status |
 | ---   | ---                 | ---      | ---        | ---    |
-|[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | TBA| 1 | 2 | Frino | Development |
-|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | TBA| 1 | 2 | Alex | Development|
-|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | TBA | 1 | 2 | Sawyer | Development|
-|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | TBA | 1 | 2 | Sawyer | Development|
-|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 | 2 | Alex | Development|
-|[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | TBA | 1 | 2 | Mike | Development|
-|[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | TBA | 1 | 2 | Mike | Development|
-|[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | TBA | 1 | 2 | Frino | Development|
+|[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | TBA| 1 | Frino | Development |
+|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | TBA| 1 | Alex | Development|
+|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | TBA | 1 | Sawyer | Development|
+|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | TBA | 1 | Sawyer | Development|
+|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 | Alex | Development|
+|[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | TBA | 1 | Mike | Development|
+|[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | TBA | 1 | Mike | Development|
+|[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | TBA | 1 | Frino | Development|
 
 ## **Acceptance Criteria**
 **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
