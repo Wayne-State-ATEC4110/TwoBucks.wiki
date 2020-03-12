@@ -14,7 +14,7 @@
 |[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | TBA| 1 | TBA | TBA | Unassigned |
 |[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | TBA | 1 |TBA | TBA | Unassigned |
 |[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | TBA | 1 | TBA | TBA | Unassigned |
-|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 |TBA | TBA|| Unassigned |
+|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 |TBA | TBA| Unassigned |
 |[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | TBA | 1 | TBA | TBA | Unassigned |
 |[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | TBA | 1 | TBA | TBA | Unassigned |
 |[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | TBA | 1 | TBA | TBA | Unassigned |
