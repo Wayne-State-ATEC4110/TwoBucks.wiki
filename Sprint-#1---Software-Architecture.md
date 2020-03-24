@@ -3,10 +3,10 @@
 ## **Section #1 - Software architecture diagram**
 
 **Class Diagram**
-![](https://github.com/Wayne-State-ATEC4110/TwoBucks/blob/mike/TwoBucks/classDiagramImage.PNG)
+![](https://i.imgur.com/vkUzMyG.png)
 
 **Sequence Diagram**
-![](https://github.com/Wayne-State-ATEC4110/TwoBucks/blob/mike2/sequenceDiagramSprint1.png)
+![](https://i.imgur.com/kW9RZXD.png)
 
 ## **Section #2 - Components**
 * Class Main will handle taking the user to their designated interfaces from the beginning to the end of the application. Using the createUser and loadUser functions from the CreateUserProfile and LoadUserProfile classes for handling the profile and then prompting the user with showOption, selectOption and getOption functions from the menu class for guiding the user to their respective interface. 
@@ -27,7 +27,7 @@
 * Class EnterWeeklyExpense will contain a function called setUserExpenses() which will be called in the main function to allow the user to enter their weekly expenses and store it in variable userExpenses
 
 ## **Section #3 - Use case diagram**
-![](https://github.com/Wayne-State-ATEC4110/TwoBucks/blob/mike2/useCaseMainImage.PNG)
+![](https://i.imgur.com/DR0g041.png)
 
 ## **Section #4 - Architecture style**
 * Pipe and Filter
