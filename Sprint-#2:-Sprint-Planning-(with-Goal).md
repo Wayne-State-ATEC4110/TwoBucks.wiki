@@ -1,11 +1,12 @@
 # Sprint #2: Sprint Planning (with Goal)
 
 ## **Sprint Goal**
-* Maintain SOLID design principles
-* Implement the individual tasks listed below effectively with synchronization to deliver a working demo application
-* Clear naming of functions and variables so that peer reviewers can understand code
-* Error handling must be taken into consideration
-* Ensure Sprint 2 features work smoothly with implemented Sprint 1 features
+* Fix bugs from Sprint #1
+* Ensure Sprint #2 features work smoothly with implemented Sprint #1 features
+* Commit code more frequently than Sprint #1
+* Push to master branch after significant changes (if stable)
+* Track time spent diligently
+* Conduct peer code reviews on Pull Requests
 
 ## **Sprint Backlog**
 | User Story | Estimation / Actual | Priority | Developer | Status |
