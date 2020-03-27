@@ -26,7 +26,7 @@
 | [Bug3. Exception Handling on EnterFinancialGoals class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/93) | TBA | TBA | Development |
 | [Bug4. Exception Handling on EnterWeeklyIncome class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/94) | TBA | TBA | Development |
 | [Bug9. Debt Calculator Outputs Weeks Remaining Too Many Times](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/99) | 1 / 1 | Mike | Done |
-| [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) |
+| [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | TBA | TBA | Development |
 
 ## **Acceptance Criteria**
 **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
