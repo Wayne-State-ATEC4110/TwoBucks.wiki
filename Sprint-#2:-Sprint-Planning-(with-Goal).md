@@ -32,7 +32,12 @@
 ## **Acceptance Criteria**
 **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
 
-* 
+* The program shall display the user's spending goal.
+* The program shall display how much the user spent.
+* The program shall calculate and determine whether the user exceeded, matched, or spent less than their spending goal and display a message reflecting this.
+* The program shall display the user's saving goal.
+* The program shall display how much the user saved.
+* The program shall calculate and determine whether the user saved more, exactly, or less than their goal and display a message reflecting this.
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 
