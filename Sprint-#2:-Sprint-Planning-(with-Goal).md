@@ -42,11 +42,23 @@
 
 **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
 
-* 
+* The user shall select a category from their budget.
+* The user shall enter a value to remove from the category.
+* The application shall update the budget with the new amount.
+* If the user's amount to remove equals or exceeds the existing budget amount for that category, that category for the budget should become zero.
 
 **[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
 
-* 
+* The user shall enter their total income as one amount.
+* The application shall prompt the user to enter their expenses by the following categories:
+  * Rent
+  * Utilities
+  * Food
+  * Travel
+  * Healthcare
+  * Entertainment
+* The application shall calculate the net change for the month.
+* The application shall display the budget and net change for the month.
 
 **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
 
@@ -76,11 +88,17 @@
 
 **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
 
-* 
+* User selects a category to remove an amount from.
+* User enters an amount to remove.
+* Application updates the user's budget.
+* Application displays the user's budget.
 
 **[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
 
-* 
+* User enters their total income.
+* User enters their expenses by category.
+* Application calculates the net income.
+* Application displays the user's budget.
 
 **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
 
