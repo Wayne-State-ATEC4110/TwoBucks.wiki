@@ -28,4 +28,7 @@
 * [Application displays the user's budget.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/121)
 
 ## **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)** Tasks
-* 
+* [Create Menu.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/126)
+* [Update First Name.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/127)
+* [Update Last Name.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/128)
+* [Update Email.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/129)
