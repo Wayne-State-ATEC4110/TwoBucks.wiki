@@ -32,12 +32,12 @@
 ## **Acceptance Criteria**
 **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
 
-* The program shall display the user's spending goal.
-* The program shall display how much the user spent.
-* The program shall calculate and determine whether the user exceeded, matched, or spent less than their spending goal and display a message reflecting this.
-* The program shall display the user's saving goal.
-* The program shall display how much the user saved.
-* The program shall calculate and determine whether the user saved more, exactly, or less than their goal and display a message reflecting this.
+* The application shall display the user's spending goal.
+* The application shall display how much the user spent.
+* The application shall calculate and determine whether the user exceeded, matched, or spent less than their spending goal and display a message reflecting this.
+* The application shall display the user's saving goal.
+* The application shall display how much the user saved.
+* The application shall calculate and determine whether the user saved more, exactly, or less than their goal and display a message reflecting this.
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 
@@ -77,7 +77,21 @@
 
 **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
 
-* 
+* The application shall display a menu for the user to make a selection of updating their first name, last name, or email
+* The user shall be prompted for entry
+* An incorrect entry shall result in a message that the entry was invalid, giving the user the chance for reentry
+* An entry of '1' shall allow the user to enter their existing first name 
+* If the user's entry of their existing first name does not match the first name that is currently saved, user will be prompted for entry with a message stating that the name does not exist
+* A valid entry of the user's existing first name will result in a prompt for the user to enter in their new first name
+* The new first name will be saved to the user's profile
+* An entry of '2' shall allow the user to enter their existing last name 
+* If the user's entry of their existing last name does not match the last name that is currently saved, user will be prompted for entry with a message stating that the name does not exist
+* A valid entry of the user's existing last name will result in a prompt for the user to enter in their new last name
+* The new last name will be saved to the user's profile
+* An entry of '3' shall allow the user to enter their existing email 
+* If the user's entry of their existing email does not match the email that is currently saved, user will be prompted for entry with a message stating that the email does not exist
+* A valid entry of the user's existing email will result in a prompt for the user to enter in their new email
+* The new email will be saved to the user's profile
 
 
 ## **Individual Tasks**
