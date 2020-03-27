@@ -16,10 +16,16 @@
 * 
 
 ## **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)** Tasks
-* 
+* [User selects a category to remove an amount from.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/122)
+* [User enters an amount to remove.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/123)
+* [Application updates the user's budget.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/124)
+* [Application displays the user's budget.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/125)
 
 ## **[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)** Tasks
-* 
+* [User enters their total income.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/118)
+* [User enters their expenses by category.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/119)
+* [Application calculates the net income.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/120)
+* [Application displays the user's budget.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/121)
 
 ## **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)** Tasks
 * 
