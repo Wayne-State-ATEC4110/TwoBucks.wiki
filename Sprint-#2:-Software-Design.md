@@ -2,9 +2,10 @@
 
 ## **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
 ### Design Pattern:
-* 
+*
 ### SOLID principles used:
-* 
+* Single Responsibility Principle (SRP) - only responsibility is to calculate a report of the user's spending/saving
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
 
 ## **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 ### Design Pattern:
@@ -45,4 +46,5 @@
 ### Design Pattern:
 * 
 ### SOLID principles used:
-* 
+* Single Responsibility Principle (SRP) - only responsibility is to update basic user information (first name, last name, email)
+* Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
