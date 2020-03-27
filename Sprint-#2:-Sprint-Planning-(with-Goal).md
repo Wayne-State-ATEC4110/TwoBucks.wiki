@@ -105,7 +105,7 @@
 
 **[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
 
-* User enters their total income.
+* [User enters their total income.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/118)
 * User enters their expenses by category.
 * Application calculates the net income.
 * Application displays the user's budget.
