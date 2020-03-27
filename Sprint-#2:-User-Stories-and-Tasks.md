@@ -1,7 +1,8 @@
 # **Sprint #2: User Stories and Tasks**
 
 ## **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)** Tasks
-* 
+* [Spending Analysis.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/130)
+* [Saving Analysis.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/131)
 
 ## **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)** Tasks
 * 
