@@ -29,7 +29,7 @@
 
 | Bug | Estimation / Actual | Developer | Status | Sprint |
 | --- |      ----           |     ---   |   ---  |    --- |
-| [Bug1. Validating Input in DebtCalculator class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/91)] | 1 / 2 | Mike | Done | 2 |
+| [Bug1. Validating Input in DebtCalculator class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/91) | 1 / 2 | Mike | Done | 2 |
 | [Bug2. Exception Handling on EnterWeeklyExpense class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/92) | TBA | TBA | Development | 2 |
 | [Bug3. Exception Handling on EnterFinancialGoals class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/93) | TBA | TBA | Development | 2 |
 | [Bug4. Exception Handling on EnterWeeklyIncome class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/94) | TBA | TBA | Development | 2 |
