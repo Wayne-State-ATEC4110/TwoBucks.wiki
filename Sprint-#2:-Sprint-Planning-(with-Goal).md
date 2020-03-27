@@ -60,7 +60,7 @@
 **[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
 
 * The user shall enter their total income as one amount.
-* The application shall prompt the user to enter their expenses by the following categories:
+* The application shall prompt the user to enter their expenses one at a time in the following categories:
   * Rent
   * Utilities
   * Food
@@ -98,10 +98,10 @@
 
 **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
 
-* User selects a category to remove an amount from.
-* User enters an amount to remove.
-* Application updates the user's budget.
-* Application displays the user's budget.
+* [User selects a category to remove an amount from.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/122)
+* [User enters an amount to remove.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/123)
+* [Application updates the user's budget.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/124)
+* [Application displays the user's budget.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/125)
 
 **[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
 
