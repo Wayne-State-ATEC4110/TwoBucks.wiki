@@ -108,7 +108,7 @@
 * [User enters their total income.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/118)
 * [User enters their expenses by category.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/119)
 * [Application calculates the net income.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/120)
-* Application displays the user's budget.
+* [Application displays the user's budget.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/121)
 
 **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
 
