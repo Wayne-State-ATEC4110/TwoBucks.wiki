@@ -12,8 +12,8 @@
 |[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) | 1 / 2 | 4 | 1 | Mike | Done |
 |[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | 2 / 2 | 1 | 2 | Frino | Done |
 |[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | TBA| 1 | 2 | Alex | Development|
-|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | TBA | 1 | 2 | Sawyer | Development|
-|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | TBA | 1 | 2 | Sawyer | Development|
+|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | 2 / 2 | 1 | 2 | Sawyer | Done |
+|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | 2 / 3 | 1 | 2 | Sawyer | Done |
 |[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 | 2 | Alex | Development|
 |[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | 1 / 2 | 1 | 2 | Mike | Done |
 |[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | 2 / 6 | 1 | 2 | Mike | Done |
