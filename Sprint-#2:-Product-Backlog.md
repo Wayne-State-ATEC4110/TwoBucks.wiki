@@ -15,8 +15,8 @@
 |[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | TBA | 1 | 2 | Sawyer | Development|
 |[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | TBA | 1 | 2 | Sawyer | Development|
 |[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | TBA | 1 | 2 | Alex | Development|
-|[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | TBA | 1 | 2 | Mike | Development|
-|[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | TBA | 1 | 2 | Mike | Development|
+|[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | 1 / 2 | 1 | 2 | Mike | Done |
+|[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | 2 / 6 | 1 | 2 | Mike | Done |
 |[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | TBA | 1 | 2 | Frino | Development|
 |[US.4 Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | TBA | 3 | TBA | TBA | Unassigned |
 |[US12. Calculate Week vs Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | TBA | 3 | TBA | TBA | Unassigned |
