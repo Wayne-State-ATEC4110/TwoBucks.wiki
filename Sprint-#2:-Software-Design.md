@@ -2,7 +2,7 @@
 
 ## **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
 ### Design Pattern:
-*
+* Builder - the report is constructed by getting information from a created User object
 ### SOLID principles used:
 * Single Responsibility Principle (SRP) - only responsibility is to calculate a report of the user's spending/saving
 * Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
@@ -44,7 +44,7 @@
 
 ## **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
 ### Design Pattern:
-* 
+* Builder - the variables that are updated through this feature build upon the User object
 ### SOLID principles used:
 * Single Responsibility Principle (SRP) - only responsibility is to update basic user information (first name, last name, email)
 * Open Closed Principle (OCP) - the class is able to be extended, but is closed for modification
