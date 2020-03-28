@@ -2,7 +2,7 @@
 
 ## Section 1 - Software Architecture Diagram ##
 
-![](https://imgur.com/VKNfk0X)
+![](https://i.imgur.com/VKNfk0X)
 
 ## Section 2 - Components ##
 
