@@ -13,7 +13,7 @@ The User Interface component will be the menu object that is created in the main
 The acting database component will be the Users.txt file where the User specific information is stored and retrieved by methods throughout the application.
 
 ### Data Interfaces ###
-The data interface components will be the features that the application consists of where the user is able to interact and build upon their profile or the User object.
+The data interface components will be the features that the application consists of where the user is able to interact and build upon their profile or the User object. 
 
 These components include:
 * [Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/14)
@@ -26,6 +26,8 @@ These components include:
 * [Budget (2/2)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)
 * [Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)
 * [Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)
+
+### Business Logic ###
 
 
 ## Section 3 - Use Case Diagram ##
