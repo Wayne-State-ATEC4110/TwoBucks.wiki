@@ -33,5 +33,9 @@
 | [Bug2. Exception Handling on EnterWeeklyExpense class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/92) | 1 / 1 | Sawyer | Done | 2 |
 | [Bug3. Exception Handling on EnterFinancialGoals class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/93) | 1 / 1 | Frino | Done | 2 |
 | [Bug4. Exception Handling on EnterWeeklyIncome class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/94) | 1 / 1 | Frino | Done | 2 |
+| [Bug5. Exception Handling CreateUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/95) | TBA | TBA | Done | 2 |
+| [Bug6. Exception Handling LoadUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/96) | TBA | TBA | Done | 2 |
+| [Bug7. Save function does not save multiple users](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/97) | TBA | TBA | Done | 2 |
+| [Bug8. Problem if multiple users have the same name](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/98) | TBa | TBA | Done | 2 |
 | [Bug9. Debt Calculator Outputs Weeks Remaining Too Many Times](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/99) | 1 / 1 | Mike | Done | 2 |
 | [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | 1 / 2 | Sawyer | Done | 2 |
