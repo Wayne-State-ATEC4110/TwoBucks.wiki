@@ -8,10 +8,14 @@
 * 
 
 ## **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)** Tasks
-* 
+* [User selects a category to add an amount to](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/139)
+* [User enters an amount to add](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/140)
+* [Application updates the user's budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/141)
+* [Application displays the user's budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/142)
 
 ## **[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)** Tasks
-*
+* [Application calculates the user's spendings left to meet their set goal](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/143)
+* [Application displays the user's spendings left to meet their set goal](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/144)
  
 ## **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)** Tasks
 * 
