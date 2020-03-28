@@ -28,7 +28,7 @@ These components include:
 * [Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)
 
 ### Business Logic ###
-
+The component of business logic will be taken care of through the communication between the data interface components and the User class which works closely with the CreateUserProfile, LoadUserProfile, and FileManager classes. The goal of this component is to ensure that the program flow works effectively. 
 
 ## Section 3 - Use Case Diagram ##
 
