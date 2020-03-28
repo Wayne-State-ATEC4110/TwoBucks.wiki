@@ -2,15 +2,15 @@
 
 ## Section 1 - Software Architecture Diagram ##
 
-*
+
 
 ## Section 2 - Components ##
 
-*
+
 
 ## Section 3 - Use Case Diagram ##
 
-*
+
 
 ## Section 4 - Architecture Style ##
 The Software Architecture that our team has decided to implement is the **Event-Driven Architecture**.
