@@ -34,13 +34,15 @@
 ### Design Pattern:
 * 
 ### SOLID principles used:
-* 
+* Single Responsibility Principle - The Budget class handles all categorized budgeting.
+* Open/Closed Principle - The Budget class is open for extension but closed for modification.
 
 ## **[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
 ### Design Pattern:
 * 
 ### SOLID principles used:
-* 
+* Single Responsibility Principle - The Budget class handles all categorized budgeting.
+* Open/Closed Principle - The Budget class is open for extension but closed for modification.
 
 ## **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
 ### Design Pattern:
