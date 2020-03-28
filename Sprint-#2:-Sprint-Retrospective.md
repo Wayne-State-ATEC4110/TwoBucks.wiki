@@ -1,6 +1,7 @@
 # Sprint #2: Sprint Retrospective
 
 ## **What went well**
+* Frequent SCRUM meetings
 * Team committed code more frequently
 * Team pushed to Master branch more frequently
 * Bugs were fixed in a timely manner
