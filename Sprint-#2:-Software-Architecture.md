@@ -6,6 +6,7 @@
 
 ## Section 2 - Components ##
 
+###User Interface###
 
 
 ## Section 3 - Use Case Diagram ##
