@@ -1,6 +1,8 @@
-Sprint #2: Unit Testing
+# Sprint #2: Unit Testing
 
 **[US10. Calculate Goals vs. Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16)**
+
+![](https://i.imgur.com/a3hrwzD.png)
 
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
