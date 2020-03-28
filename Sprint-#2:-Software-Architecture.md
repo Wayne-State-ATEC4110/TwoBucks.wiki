@@ -7,6 +7,11 @@
 ## Section 2 - Components ##
 
 ### User Interface ###
+The User Interface component will be the menu object that is created in the main class. This will give the user the chance to interact with the application and view/request services that it provides.
+
+### Database ###
+The acting database component will be the Users.txt file where the User specific information is stored and retrieved by methods throughout the application.
+
 
 
 ## Section 3 - Use Case Diagram ##
