@@ -2,7 +2,7 @@
 
 ## Section 1 - Software Architecture Diagram ##
 
-![](https://i.imgur.com/VKNfk0X)
+`<blockquote class="imgur-embed-pub" lang="en" data-id="VKNfk0X"><a href="//imgur.com/VKNfk0X"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
 
 ## Section 2 - Components ##
 
