@@ -45,12 +45,17 @@
 
 **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 
-* 
+* The user shall select a category from their budget.
+* The user shall enter a value to add to the category.
+* The application shall update the budget with the new amount.
 
 **[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)**
 
-*
- 
+* The user shall add or remove from their budget.
+* The application shall inform the user of their amount of spending money left according to the user's financial goal.
+* The application shall inform the user of their current financial goal.
+* If the user has yet to create a financial goal the application will inform the user to make one.
+
 **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
 
 * 
