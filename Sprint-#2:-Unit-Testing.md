@@ -12,10 +12,10 @@
 
 
 **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
-![](https://i.imgur.com/lBpfwud.png)
+![](https://i.imgur.com/2Skuwge.png)
 
 **[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)**
-![](https://i.imgur.com/4N2l0HB.png)
+![](https://i.imgur.com/iD3pZcU.png)
 
 
 **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
