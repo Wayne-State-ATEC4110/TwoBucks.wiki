@@ -47,7 +47,7 @@ In this case, we can consider the Main class as the central unit or event bus wh
   * These methods would compute and deliver a final result to the user or the user's profile.
   * There are not shared stated between the slaves as the classes are able to function independently of each other. 
 
-* Event Drive Architecture
+* Event-Driven Architecture
   * In this alternate architecture, the Main class would function as the event bus, the class object as the event source, the class methods as the channels, and the Scanner class as the event listener. 
   * The class objects would instantiate methods by performing function calls as needed. 
   * The Scanner would be ready to ready any input given by the user to properly execute the necessary commands. 
