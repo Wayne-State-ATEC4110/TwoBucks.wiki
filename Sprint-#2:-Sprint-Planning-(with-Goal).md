@@ -12,11 +12,10 @@
 | User Story | Estimation / Actual | Priority | Developer | Status |
 | ---   | ---                 | ---      | ---        | ---    |
 |[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | 2 /2 | 1 | Frino | Done |
-|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | 4/8
-| 1 | Alex | Development|
+|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | 4/8 | 1 | Alex | Development|
 |[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | 2 / 2 | 1 | Sawyer | Done |
 |[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | 2 / 3 | 1 | Sawyer | Done |
-|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | 4/4 | 1 | Alex | Development|
+|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | 4/4 | 1 | Alex | Done |
 |[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | 1 / 2 | 1 | Mike | Done|
 |[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | 2 / 6 | 1 | Mike | Done|
 |[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | 3 / 5 | 1 | Frino | Done|
@@ -27,10 +26,10 @@
 | [Bug2. Exception Handling on EnterWeeklyExpense class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/92) | 1 / 1 | Sawyer | Done |
 | [Bug3. Exception Handling on EnterFinancialGoals class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/93) | 1 / 1 | Frino | Done |
 | [Bug4. Exception Handling on EnterWeeklyIncome class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/94) | 1 / 1 | Frino | Done |
-| [Bug5. Exception Handling CreateUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/95) | TBA | TBA | Done |
-| [Bug6. Exception Handling LoadUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/96) | TBA | TBA | Done|
-| [Bug7. Save function does not save multiple users](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/97) | TBA | TBA | Done |
-| [Bug8. Problem if multiple users have the same name](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/98) | TBa | TBA | Done |
+| [Bug5. Exception Handling CreateUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/95) | 1/1 | Alex | Done |
+| [Bug6. Exception Handling LoadUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/96) | 1/1 | Alex | Done|
+| [Bug7. Save function does not save multiple users](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/97) | 4/6 | Alex | Done |
+| [Bug8. Problem if multiple users have the same name](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/98) | 1/1 | Alex | Done |
 | [Bug9. Debt Calculator Outputs Weeks Remaining Too Many Times](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/99) | 1 / 1 | Mike | Done |
 | [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | 1 / 2 | Sawyer | Done |
 
