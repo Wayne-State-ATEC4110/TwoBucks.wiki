@@ -15,16 +15,18 @@
 
 ## **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 ### Design Pattern:
-* 
-### SOLID principles used:
-* 
-
-## **[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)**
-### Design Pattern:
-* Builder pattern - The Budget class, as a member of the User class, serves to separate the construction of a User class object from it's representation.
+* Builder pattern - The Budget class, as a member of the User class, serves to separate the construction of a User class object from its representation.
 ### SOLID principles used:
 * Single Responsibility Principle - The Budget class handles all categorized budgeting.
 * Open/Closed Principle - The Budget class is open for extension but closed for modification.
+
+## **[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)**
+### Design Pattern:
+* Builder - The report given to the user is created step by step by pulling the information stored in the built User object.
+### SOLID principles used:
+* Single Responsibility Principle (SRP) - The only responsibility is to calculate a report of the user's spendings until their goal is reached.
+* Open Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
+
 ## **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
 ### Design Pattern:
 * 
