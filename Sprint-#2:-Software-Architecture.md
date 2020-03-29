@@ -32,7 +32,7 @@ The component of business logic will be taken care of through the communication 
 
 ## Section 3 - Use Case Diagram ##
 
-
+![](https://imgur.com/jiKB1Jq)
 
 ## Section 4 - Architecture Style ##
 The Software Architecture that our team has decided to implement is the **Monolithic Architecture**.
