@@ -9,9 +9,11 @@
 
 ## **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 ### Design Pattern:
-* 
+* Builder - The Week Class is a member of the User Class. It serves to save User variables to a previous week object for comparison purposes. 
+
 ### SOLID principles used:
-* 
+* Single Responsibility Principle (SRP) - The only responsibility is to handle the Week user object
+* Open Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
 
 ## **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 ### Design Pattern:
@@ -29,13 +31,14 @@
 
 ## **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
 ### Design Pattern:
-* 
+* Builder - When the class displays the user's goals it calls from a user object and budget object within the user object. 
 ### SOLID principles used:
-* 
+* Single Responsibility Principle - The DisplayGoals class handles displaying User goals and their progress to those goals. 
+* Open/Closed Principle - The DisplayGoals class is open for extension but closed for modification.
 
 ## **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
 ### Design Pattern:
-* Builder pattern - The Budget class, as a member of the User class, serves to separate the construction of a User class object from it's representation.
+* Builder pattern - The Budget class, as a member of the User class, serves to separate the construction of a User class object from its representation.
 ### SOLID principles used:
 * Single Responsibility Principle - The Budget class handles all categorized budgeting.
 * Open/Closed Principle - The Budget class is open for extension but closed for modification.
