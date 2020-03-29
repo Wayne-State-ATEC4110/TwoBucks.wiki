@@ -45,7 +45,11 @@
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 
-* 
+* User shall select that they want to progress to next week.
+* The system will display a message informing the user if they proceed, they cannot update their week further
+* The system will prompt the user to select "1. Confirm" or "2. Exit"
+* If the user selects 1, the system shall copy their previous week
+* If the user selects 2, the system shall send the user back to the main menu
 
 **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 
@@ -114,11 +118,7 @@
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 
-* User shall select that they want to progress to next week.
-* The system will display a message informing the user if they proceed, they cannot update their week further
-* The system will prompt the user to select "1. Confirm" or "2. Exit"
-* If the user selects 1, the system shall copy their previous week
-* If the user selects 2, the system shall send the user back to the main menu
+*
 
 **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 
