@@ -118,7 +118,8 @@
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 
-*
+* [User chooses to progress to next week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/56)
+* [User cannot edit previous weeks](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/73)
 
 **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 
@@ -134,7 +135,7 @@
  
 **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
 
-* 
+* [Application Displays User Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/78)
 
 **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
 
