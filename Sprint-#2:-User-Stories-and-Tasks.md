@@ -5,7 +5,8 @@
 * [Saving Analysis.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/131)
 
 ## **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)** Tasks
-* 
+* [User chooses to progress to next week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/56)
+* [User cannot edit previous weeks](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/73) 
 
 ## **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)** Tasks
 * [User selects a category to add an amount to](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/139)
@@ -18,7 +19,8 @@
 * [Application displays the user's spendings left to meet their set goal](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/144)
  
 ## **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)** Tasks
-* 
+* [Application Displays User Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/78)
+* [Application Displays User Goals Accurately](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/65)
 
 ## **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)** Tasks
 * [User selects a category to remove an amount from.](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/122)
