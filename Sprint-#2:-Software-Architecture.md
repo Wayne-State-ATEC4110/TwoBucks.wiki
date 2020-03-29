@@ -43,6 +43,6 @@ In this case, we can consider the Main class as the central unit or event bus wh
 
 ## Section 5 - Alternate Architecture Styles ## 
 * Master Slave Architecture
-** In this alternate architecture, the main menu would function as the master component where tasks would be delegated to class methods, or slaves, designated by the user's input.
-** These methods would compute and deliver a final result to the user or the user's profile.
-** There are not shared stated between the slaves as the classes are able to function independently of each other. 
+  * In this alternate architecture, the main menu would function as the master component where tasks would be delegated to class methods, or slaves, designated by the user's input.
+  * These methods would compute and deliver a final result to the user or the user's profile.
+  * There are not shared stated between the slaves as the classes are able to function independently of each other. 
