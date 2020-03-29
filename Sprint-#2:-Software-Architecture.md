@@ -42,3 +42,7 @@ We have decided on this architecture style because the program will be interacti
 In this case, we can consider the Main class as the central unit or event bus which generate events requested by the user by instantiating classes. 
 
 ## Section 5 - Alternate Architecture Styles ## 
+* Master Slave Architecture
+** In this alternate architecture, the main menu would function as the master component where tasks would be delegated to class methods, or slaves, designated by the user's input.
+** These methods would compute and deliver a final result to the user or the user's profile.
+** There are not shared stated between the slaves as the classes are able to function independently of each other. 
