@@ -7,7 +7,7 @@
 * Bugs were documented and fixed in a timely manner
 
 ## **What could be improved**
-* Features could be completed earlier so testing can begins sooner
+* Features could be completed earlier so testing can begin sooner
 * Documentation should happen as features develop
 * Questions about syllabus requirements were not clarified as early as they could have been
 
