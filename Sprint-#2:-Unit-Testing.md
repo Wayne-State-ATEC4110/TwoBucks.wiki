@@ -6,6 +6,9 @@
 
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
+![](https://i.imgur.com/F8yV3zN.png)
+![](https://i.imgur.com/kmG6Cxh.png)
+![](https://i.imgur.com/ePPUVbt.png)
 
 
 **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
@@ -16,7 +19,7 @@
 
 
 **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
-
+![](https://i.imgur.com/HyFDfX7.png)
 
 
 **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) & [US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
