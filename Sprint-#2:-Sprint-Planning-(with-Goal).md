@@ -62,7 +62,10 @@
 
 **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
 
-* 
+* The user shall select user goals.
+* The application shall display the user's current savings and spending goals.
+* The application shall display how much the user has spent and current progress to their spend goal.
+* The application shall display how much the user has saved and current progress to their savings goal.  
 
 **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
 
@@ -111,7 +114,11 @@
 
 **[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8)**
 
-* 
+* User shall select that they want to progress to next week.
+* The system will display a message informing the user if they proceed, they cannot update their week further
+* The system will prompt the user to select "1. Confirm" or "2. Exit"
+* If the user selects 1, the system shall copy their previous week
+* If the user selects 2, the system shall send the user back to the main menu
 
 **[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11)**
 
