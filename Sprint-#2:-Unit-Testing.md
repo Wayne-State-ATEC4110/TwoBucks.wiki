@@ -19,11 +19,12 @@
 
 
 
-**[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
+**[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) & [US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
 
-
-
-**[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42)**
+![](https://i.imgur.com/njIS4Ji.png)
+![](https://i.imgur.com/tdD5z4N.png)
+![](https://i.imgur.com/vkWoun0.png)
+![](https://i.imgur.com/vlOcPTV.png)
 
 
 **[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44)**
