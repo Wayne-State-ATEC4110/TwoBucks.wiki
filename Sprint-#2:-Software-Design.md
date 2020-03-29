@@ -21,9 +21,10 @@
 
 ## **[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12)**
 ### Design Pattern:
-* 
+* Builder pattern - The Budget class, as a member of the User class, serves to separate the construction of a User class object from it's representation.
 ### SOLID principles used:
-* 
+* Single Responsibility Principle - The Budget class handles all categorized budgeting.
+* Open/Closed Principle - The Budget class is open for extension but closed for modification.
 ## **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
 ### Design Pattern:
 * 
