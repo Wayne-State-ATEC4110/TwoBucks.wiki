@@ -3,6 +3,8 @@
 ## Section 1 - Software Architecture Diagram ##
 
 ![](https://i.imgur.com/VKNfk0X.png)
+
+# Activity Diagram - Right Click -> Open image in new page to view #
 ![](https://i.imgur.com/QMV42cs.jpg)
 
 ## Section 2 - Components ##
