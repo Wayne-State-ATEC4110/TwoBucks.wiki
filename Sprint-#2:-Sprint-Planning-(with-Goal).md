@@ -136,6 +136,7 @@
 **[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39)**
 
 * [Application Displays User Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/78)
+* [Application Displays User Goals Accurately](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/65)
 
 **[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41)**
 
