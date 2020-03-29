@@ -49,3 +49,5 @@ In this case, we can consider the Main class as the central unit or event bus wh
 
 * Event Drive Architecture
   * In this alternate architecture, the Main class would function as the event bus, the class object as the event source, the class methods as the channels, and the Scanner class as the event listener. 
+  * The class objects would instantiate methods by performing function calls as needed. 
+  * The Scanner would be ready to ready any input given by the user to properly execute the necessary commands. 
