@@ -1,1 +1,57 @@
-Sprint #3: Software Design
+# **Sprint #3: Software Design**
+
+## **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
+
+## **[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
+
+## **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
+
+## **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
+
+## **[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
+
+## **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
+
+## **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
+
+## **[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43)**
+### Design Pattern:
+* 
+### SOLID principles used:
+* 
+* 
