@@ -1,1 +1,27 @@
-Sprint #3: Software Architecture
+# Sprint #2: Software Architecture #
+
+## Section 1 - Software Architecture Diagram ##
+
+### Software Architecture Diagram
+
+### Activity Diagram ###
+
+## Section 2 - Components ##
+
+
+## Section 3 - Use Case Diagram ##
+
+
+## Section 4 - Architecture Style ##
+The Software Architecture that our team has decided to implement is the 
+
+## Section 5 - Alternate Architecture Styles ## 
+* Master Slave Architecture
+  * In this alternate architecture, the main menu would function as the master component where tasks would be delegated to class methods, or slaves, designated by the user's input.
+  * These methods would compute and deliver a final result to the user or the user's profile.
+  * There are not shared stated between the slaves as the classes are able to function independently of each other. 
+
+* Event-Driven Architecture
+  * In this alternate architecture, the Main class would function as the event bus, the class object as the event source, the class methods as the channels, and the Scanner class as the event listener. 
+  * The class objects would instantiate methods by performing function calls as needed. 
+  * The Scanner would be ready to read any input given by the user to properly execute the necessary commands. 
