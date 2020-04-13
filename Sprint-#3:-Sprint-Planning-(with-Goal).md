@@ -44,7 +44,8 @@
 
 **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)**
 
-* 
+* User shall select to send data report to email
+* The system shall create a report with their financial information and send it to their email address
 
 **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17)**
 
@@ -56,7 +57,15 @@
 
 **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 
-* 
+* The user shall enter information to update their financial information
+* The system shall calculate the user's score based on their budget entries, income, and goals. 
+* The system shall rank the user based on their score using a tiered system. 
+  * Novice: 0-500
+  * Rookie: 501- 1500
+  * Intermediate: 1500-4000
+  * Master: 4001-8000
+  * Grand Master 8000-16000
+  * Financial Guru: 16001+
 
 **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40)**
 
