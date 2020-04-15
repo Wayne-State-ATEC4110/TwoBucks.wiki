@@ -7,6 +7,8 @@
 * Push to master branch after significant changes (if stable)
 * Track time spent diligently
 * Conduct peer code reviews on Pull Requests
+* Standardize menus across all modules
+* Set up continuous integration to verify that unit tests are successful after each build
 
 ## **Sprint Backlog**
 | User Story | Estimation / Actual | Priority | Developer | Status |
@@ -69,11 +71,11 @@
 
 **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40)**
 
-* 
+* Program shall display the user's budget for the current week, the previous week, and the initial week using the application.
 
 **[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43))**
 
-* 
+* Program shall display the user's score and rank at the top of the main menu
 
 
 ## **Individual Tasks**
