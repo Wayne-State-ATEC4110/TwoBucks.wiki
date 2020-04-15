@@ -19,8 +19,8 @@
 |[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | ? / ? | 1 | Sawyer | Development |
 |[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | ?/? | 1 | Alex | Development |
 |[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) | ? / ? | 5 | Mike | Development|
-|[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) | 1 / 2 | 1 | Mike | Development|
-|[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | 1 / 2 | 3 | Mike | Development|
+|[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) | 1 / 2 | 1 | Mike | Done|
+|[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | 1 / 2 | 3 | Mike | Done|
 
 | Bug | Estimation / Actual | Developer | Status |
 | --- |      ----           |     ---   |   ---  |
@@ -34,7 +34,7 @@
 | [Bug8. Problem if multiple users have the same name](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/98) | 1/1 | Alex | Done |
 | [Bug9. Debt Calculator Outputs Weeks Remaining Too Many Times](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/99) | 1 / 1 | Mike | Done |
 | [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | 1 / 2 | Sawyer | Done |
-
+| [Bug11.User Rank displays as Null during first week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/158) | 1/1 |Mike|Done|
 ## **Acceptance Criteria**
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
