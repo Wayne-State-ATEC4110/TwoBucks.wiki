@@ -10,3 +10,4 @@
 ## **Action items for improvement in future projects**
 * Design functions that can be unit tested so that they don't have to be changed in order to test
 * Connect separate modules early on so that design issues can be addressed earlier in development
+* More modeling early in the development cycle could prevent design issues later on
