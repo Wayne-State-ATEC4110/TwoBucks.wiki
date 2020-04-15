@@ -19,8 +19,8 @@
 |[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | ? / ? | 1 | Sawyer | Development |
 |[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | ?/? | 1 | Alex | Development |
 |[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) | ? / ? | 5 | Mike | Development|
-|[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) | ? / ? | 1 | Mike | Development|
-|[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | ? / ? | 3 | Frino | Development|
+|[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) | 1 / 2 | 1 | Mike | Development|
+|[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | 1 / 2 | 3 | Mike | Development|
 
 | Bug | Estimation / Actual | Developer | Status |
 | --- |      ----           |     ---   |   ---  |
