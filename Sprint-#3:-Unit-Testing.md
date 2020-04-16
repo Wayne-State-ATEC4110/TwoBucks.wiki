@@ -1,8 +1,12 @@
-Sprint #3: Unit Testing
+# **Sprint #3: Unit Testing**
 
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
+![](https://i.imgur.com/vLY6o9j.png)
+
 **[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5)** 
+
+![](https://i.imgur.com/7VrBTX7.png)
 
 **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)** 
 
