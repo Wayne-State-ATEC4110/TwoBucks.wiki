@@ -13,8 +13,8 @@
 ## **Sprint Backlog**
 | User Story | Estimation / Actual | Priority | Developer | Status |
 | ---   | ---                 | ---      | ---        | ---    |
-|[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | ? /? | 3 | Frino | Development |
-|[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5) | ?/? | 4 | Frino | Development|
+|[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | 3/3 | 3 | Frino | Done |
+|[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5) | 2/2 | 4 | Frino | Done|
 |[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6) | ? / ? | 5 | Alex | Development |
 |[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | ? / ? | 1 | Sawyer | Development |
 |[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | ?/? | 1 | Alex | Development |
@@ -81,11 +81,14 @@
 ## **Individual Tasks**
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
-* 
+* [Pull data specific to user to display](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/169)
+* [Format report in a clear and organized way](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/170)
+* [Display report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/171)
 
 **[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5)**
 
-* 
+* [Pull report created in CreateReport class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/172)
+* [Convert the report to be written into a text file](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/173)
 
 **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)**
 
