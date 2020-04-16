@@ -38,11 +38,12 @@
 ## **Acceptance Criteria**
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
-* 
+* The system shall create and display a report containing the user's personal financial information
 
 **[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5)**
 
-* 
+* The system shall export the user's data report to a text file
+* The system shall write the user's name and current date in the text file name
 
 **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)**
 
