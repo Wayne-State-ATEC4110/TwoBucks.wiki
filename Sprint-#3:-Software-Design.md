@@ -2,14 +2,14 @@
 
 ## **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 ### Design Pattern:
-* Iterator - The feature is implemented by producing a collection of data obtained from the creation of numerous object instances where an iterator is provided to iterate through each object, printing the expected result.
+* Iterator - The feature is implemented by producing a collection of data obtained from the creation of numerous object instances where an iterator is provided to iterate through each piece of data, printing the expected result.
 ### SOLID principles used:
 * 
 * 
 
 ## **[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5)**
 ### Design Pattern:
-* Iterator - The feature is implemented by producing a collection of data obtained from the creation of numerous object instances where an iterator is provided to iterate through each object, printing the expected result to a text file.
+* Iterator - The feature is implemented by retrieving the collection of data from the Create Organized Data Report feature and provides an iterator that iterates though each piece of data, printing the expected result to a text file.
 ### SOLID principles used:
 * 
 * 
