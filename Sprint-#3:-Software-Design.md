@@ -4,15 +4,15 @@
 ### Design Pattern:
 * Iterator - The feature is implemented by producing a collection of data obtained from the creation of numerous object instances where an iterator is provided to iterate through each piece of data, printing the expected result.
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle (SRP) - The only responsibility is to create and display a data report for the user. 
+* Open Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
 
 ## **[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5)**
 ### Design Pattern:
 * Iterator - The feature is implemented by retrieving the collection of data from the Create Organized Data Report feature and provides an iterator that iterates though each piece of data, printing the expected result to a text file.
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle (SRP) - The only responsibility is to create the report in a text file. 
+* Open Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
 
 ## **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)**
 ### Design Pattern:
