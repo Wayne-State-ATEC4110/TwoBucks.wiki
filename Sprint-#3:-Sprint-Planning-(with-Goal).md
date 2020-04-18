@@ -36,8 +36,8 @@
 | [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | 1 / 2 | Sawyer | Done |
 | [Bug11. User Rank displays as Null during first week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/158) | 1/1 |Mike|Done|
 | [Bug12. Budget Reminder Functionality ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/154) | 1 / 1 | Sawyer| Done |
-| [Bug13. title ](link) | 1 / 1 | Sawyer| Done |
-| [Bug14. title ](link) | 1 / 1 | user | Done |
+| [Bug13. title ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/155) | 1 / 1 | Sawyer| Done |
+| [Bug14. title ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/156) | 1 / 1 | user | Done |
 ## **Acceptance Criteria**
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
