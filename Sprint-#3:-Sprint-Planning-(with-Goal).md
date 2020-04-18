@@ -28,16 +28,16 @@
 | [Bug2. Exception Handling on EnterWeeklyExpense class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/92) | 1 / 1 | Sawyer | Done |
 | [Bug3. Exception Handling on EnterFinancialGoals class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/93) | 1 / 1 | Frino | Done |
 | [Bug4. Exception Handling on EnterWeeklyIncome class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/94) | 1 / 1 | Frino | Done |
-| [Bug5. Exception Handling CreateUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/95) | 1/1 | Alex | Done |
-| [Bug6. Exception Handling LoadUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/96) | 1/1 | Alex | Done|
-| [Bug7. Save function does not save multiple users](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/97) | 4/6 | Alex | Done |
-| [Bug8. Problem if multiple users have the same name](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/98) | 1/1 | Alex | Done |
+| [Bug5. Exception Handling CreateUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/95) | 1 / 1 | Alex | Done |
+| [Bug6. Exception Handling LoadUser Class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/96) | 1 / 1 | Alex | Done|
+| [Bug7. Save function does not save multiple users](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/97) | 4 / 6 | Alex | Done |
+| [Bug8. Problem if multiple users have the same name](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/98) | 1 / 1 | Alex | Done |
 | [Bug9. Debt Calculator Outputs Weeks Remaining Too Many Times](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/99) | 1 / 1 | Mike | Done |
 | [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | 1 / 2 | Sawyer | Done |
-| [Bug11. User Rank displays as Null during first week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/158) | 1/1 |Mike|Done|
-| [Bug12. Budget Reminder Functionality ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/154) | 1 / 1 | Sawyer| Done |
-| [Bug13. title ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/155) | 1 / 1 | Sawyer| Done |
-| [Bug14. title ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/156) | 1 / 1 | user | Done |
+| [Bug11. Budget Reminder Functionality ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/154) | 1 / 1 | Sawyer| Done |
+| [Bug12. title ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/155) | 1 / 1 | Sawyer| Done |
+| [Bug13. title ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/156) | 1 / 1 | Alex | Done |
+| [Bug14. User Rank displays as Null during first week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/158) | 1 / 1 | Mike | Done |
 ## **Acceptance Criteria**
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
