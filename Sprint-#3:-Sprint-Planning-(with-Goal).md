@@ -34,8 +34,8 @@
 | [Bug8. Problem if multiple users have the same name](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/98) | 1 / 1 | Alex | Done |
 | [Bug9. Debt Calculator Outputs Weeks Remaining Too Many Times](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/99) | 1 / 1 | Mike | Done |
 | [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | 1 / 2 | Sawyer | Done |
-| [Bug11. Budget Reminder Functionality ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/154) | 1 / 1 | Sawyer| Done |
-| [Bug12. Login Menu ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/155) | 1 / 1 | Sawyer| Done |
+| [Bug11. Budget Reminder Functionality ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/154) | 2 / 2 | Sawyer| Done |
+| [Bug12. Login Menu ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/155) | 1 / 2 | Sawyer| Done |
 | [Bug13. Email Validation ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/156) | 1 / 1 | Alex | Done |
 | [Bug14. User Rank displays as Null during first week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/158) | 1 / 1 | Mike | Done |
 ## **Acceptance Criteria**
