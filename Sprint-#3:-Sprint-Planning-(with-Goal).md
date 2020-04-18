@@ -35,6 +35,9 @@
 | [Bug9. Debt Calculator Outputs Weeks Remaining Too Many Times](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/99) | 1 / 1 | Mike | Done |
 | [Bug10. Menu does not account for creating and logging into account](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/107) | 1 / 2 | Sawyer | Done |
 | [Bug11.User Rank displays as Null during first week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/158) | 1/1 |Mike|Done|
+| [Bug12. title ](link) | 1 / 1 | Sawyer| Done |
+| [Bug13. title ](link) | 1 / 1 | Sawyer| Done |
+| [Bug14. title ](link) | 1 / 1 | user | Done |
 ## **Acceptance Criteria**
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
