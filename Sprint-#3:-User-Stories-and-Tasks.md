@@ -22,7 +22,11 @@
 * 
 
 ## **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) Tasks**
-* 
+* [Pull relevant data from user class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/178)
+* [Calculate the difference between savings goal and actual savings](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/179)
+* [Calculate the difference between spending goal and actual spending](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/180)
+* [Calculate score based on previously calculated differences](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/181)
+* [Calculate rank based on score tiers](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/182)
 
 ## **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) Tasks**
 * 
