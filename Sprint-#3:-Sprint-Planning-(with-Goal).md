@@ -96,7 +96,10 @@
 
 **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)**
 
-* 
+* [System connects to smtp server](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/175)
+* [Pull report created in CreateReport class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/172)
+* [Write report to email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/176)
+* [Send report to user's specified email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/177)
 
 **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17)**
 
@@ -108,7 +111,11 @@
 
 **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 
-* 
+* [Pull relevant data from user class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/178)
+* [Calculate the difference between savings goal and actual savings](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/179)
+* [Calculate the difference between spending goal and actual spending](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/180)
+* [Calculate score based on previously calculated differences](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/181)
+* [Calculate rank based on score tiers](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/182) 
 
 **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40)**
 
