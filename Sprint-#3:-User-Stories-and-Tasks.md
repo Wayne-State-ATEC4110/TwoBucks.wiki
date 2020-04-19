@@ -10,7 +10,10 @@
 * [Convert the report to be written into a text file](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/173)
 
 ## **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6) Tasks**
-* 
+* [System connects to smtp server](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/175)
+* [Pull report created in CreateReport class](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/172)
+* [Write report to email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/176)
+* [Send report to user's specified email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/177)
 
 ## **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) Tasks**
 * 
