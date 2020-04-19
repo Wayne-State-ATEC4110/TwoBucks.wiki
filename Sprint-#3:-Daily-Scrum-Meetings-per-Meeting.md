@@ -1,7 +1,9 @@
 # **Sprint #3: Daily Scrum Meetings per Meeting**
 
-![](https://i.imgur.com/lHUbLlX.png)
-![](https://i.imgur.com/2H4F8rf.png)
-![](https://i.imgur.com/vHTBcUf.png)
-![](https://i.imgur.com/qSdERbt.png)
-![](https://i.imgur.com/U4AiksU.png)
+![](https://i.imgur.com/uxoqe7E.png)
+![](https://i.imgur.com/2eprlkQ.png)
+![](https://i.imgur.com/JJQgtIO.png)
+![](https://i.imgur.com/CGV9O9H.png)
+![](https://i.imgur.com/7MNoS4v.png)
+![](https://i.imgur.com/1SwysFU.png)
+![](https://i.imgur.com/KyicPq8.png)
