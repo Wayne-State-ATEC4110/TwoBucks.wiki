@@ -121,6 +121,6 @@
 
 * [Output User's current, previous, and initial weeks to the console](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/186)
 
-**[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43))**
+**[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43)**
 
-* 
+* [Output User's Score and Rank to the console](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/187)
