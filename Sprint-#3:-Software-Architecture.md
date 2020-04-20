@@ -10,15 +10,40 @@
 
 ### Presentation Layer
 
-* The **Menu** class would serve as the presentation layer as it handles all the user interface and feature communication logic. It is the first thing that the user will see upon starting the application and how the user will navigates through the application's various capabilities. 
+* The **Menu** class serves as the presentation layer as it handles all the user interface and feature communication logic. It is the first thing that the user will see upon starting the application and how the user will navigates through the application's various capabilities. 
 
 
 ### Business Layer
 
-* The **Main** class would serve as the business layer as it is responsible for executing the rules for prompting the requested features by the user from the presentation layer. 
+* The **Main** class serves as the business layer as it is responsible for executing the rules for prompting the requested features by the user from the presentation layer. 
 
 
 ### Persistence Layer
+
+* The persistence layer contains all the features/classes that make up the infrastructure of the application. This layer is responsible for the technical work and transformations of the data that is entered in by the user. 
+
+Features/Classes include:
+* **Budget class**
+* **Budget Reminder**
+* **Calculate Current Week Vs Initial Week**
+* **Calculate Current Week Vs Previous Week**
+* **Calculate Goals Vs Performance**
+* **Create Report**
+* **Create User Profile**
+* **Debt Calculator**
+* **Display Goals**
+* **Display Results**
+* **Display Score and Rank**
+* **Enter Financial Goals**
+* **Enter Weekly Expense**
+* **Enter Weekly Income**
+* **File Management**
+* **Load User Profile**
+* **Report to Text File**
+* **Send Email of Report**
+* **Update Profile**
+* **User class**
+* **Week class**
 
 
 ### Database Layer
