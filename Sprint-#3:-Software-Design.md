@@ -46,12 +46,12 @@
 ### Design Pattern:
 * 
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle - The DisplayResults class has one responsibility - to output and compare the user's weekly budgets.
+* Open/Closed Principle - The DisplayResults class is open for extension but closed for modification.
 
 ## **[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43)**
 ### Design Pattern:
 * 
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle - The DisplayScoreAndRank class has one responsibility - to output the user's score and rank.
+* Open/Closed Principle - The DisplayScoreAndRank class is open for extension but closed for modification.
