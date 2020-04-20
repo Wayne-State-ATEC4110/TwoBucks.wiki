@@ -8,12 +8,23 @@
 
 ## Section 2 - Components ##
 
+### Presentation Layer
+
+
+### Business Layer
+
+
+### Presentation Layer
+
+
+### Database Layer
+
 
 ## Section 3 - Use Case Diagram ##
 
 
 ## Section 4 - Architecture Style ##
-The Software Architecture that our team has decided to implement is the 
+The Software Architecture that our team has decided to implement is the **Layered Architecture**.
 
 ## Section 5 - Alternate Architecture Styles ## 
 * Master Slave Architecture
