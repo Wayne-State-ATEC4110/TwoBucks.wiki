@@ -26,7 +26,7 @@
 ## Section 4 - Architecture Style ##
 The Software Architecture that our team has decided to implement is the **Layered Architecture**.
 
-We have chosen to implement this software architecture style because the TwoBucks application works in a way where its components are organized in layers. The user is able to access each feature of the application, but only one feature at any given time. All the components are connected to one another, but when one layer opens the others are closed by he user's request. 
+We have chosen to implement this software architecture style because the TwoBucks application works in a way where its components are organized in layers. The user is able to access each feature of the application, but only one feature at any given time. All the components are connected to one another, but when one layer opens the others are closed by the user's request. The implementation of this architecture style also provides a clear structure of how the features are organized and proves functionality for the separated features.
 
 ## Section 5 - Alternate Architecture Styles ## 
 * Master Slave Architecture
