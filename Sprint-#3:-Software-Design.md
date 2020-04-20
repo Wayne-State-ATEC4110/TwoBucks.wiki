@@ -37,7 +37,7 @@
 
 ## **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 ### Design Pattern:
-* Builder
+* Builder- CalculateScore and CalculateRank both pull information from the User class and Budget class. That information is used to establish the user's score and rank. 
 ### SOLID principles used:
 * Single Responsibility Principle - CalculateScore and CalculateRank each have one responsibility - to calculate the user's score and the rank that goes with their score.
 * Open/Closed Principle - CalculateScore and CalculateRank are open for extension but closed for modification.
