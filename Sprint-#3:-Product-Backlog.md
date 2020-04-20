@@ -2,11 +2,27 @@
 
 | User Story | Estimation / Actual | Priority | Sprint | Developer | Status |
 | ---   | ---                 | ---      | ---    | ---       | ---    |
-|[US.4 Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | 3/3 | 3 |3| Frino | Done |
-|[US12. Calculate Week vs Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | TBA | 3 | 3 | TBA | Unassigned |
-|[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | TBA | 3 | 3| TBA | Done |
-|[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5) | 2/2 | 4 | 3 | Frino | Done |
-|[US11. Calculate Week vs Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | 2/2 | 1 | 3 | Sawyer | Done |
-|[US20. Display Results of Current, Previous, Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) | 2/2 | 1 | 3 | Sawyer | Done |
-|[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6) | 4/6 | 5 | 3 | Alex | Done |
-|[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) | 3/3 | 5 | 3 | Alex | Done |
+|[US.1 Main Menu](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/1) | 3 / 2 | 1  |  1  | Sawyer | Done |
+|[US2. Create User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/2) | 3 / 3 | 1 | 1 | Alex | Done |
+|[US3. Load User Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/3) | 4 / 8 | 2 | 1 | Alex | Done |
+|[US7. Enter Financial Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/13) | 3 / 4 | 1 | 1 | Frino | Done|
+|[US8. Enter Weekly Income](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/14) | 3 / 4 | 1 | 1 | Frino | Done |
+|[US9. Enter Weekly Expenses](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/15) | 1 / 2 | 1 | 1 | Sawyer|Done|
+|[US15. Calculate Debt Interest](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/9) | 4 / 3 | 4 | 1 | Mike | Done|
+|[US16. Calculate Remaining Time Until Debt Free](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/10) | 1 / 2 | 4 | 1 | Mike | Done |
+|[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | 2 / 2 | 1 | 2 | Frino | Done |
+|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | 4/8| 1 | 2 | Alex | Development|
+|[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | 2 / 2 | 1 | 2 | Sawyer | Done |
+|[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | 2 / 3 | 1 | 2 | Sawyer | Done |
+|[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | 4/4 | 1 | 2 | Alex | Done|
+|[US21. Remove from the Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/41) | 1 / 2 | 1 | 2 | Mike | Done |
+|[US22. Create Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/42) | 2 / 6 | 1 | 2 | Mike | Done |
+|[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | 3 / 5 | 1 | 2 | Frino | Done |
+|[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | 3 / 3 | 3 | Frino | Done |
+|[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5) | 2 / 2 | 4 | Frino | Done|
+|[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6) | 4 / ? | 5 | Alex | Development |
+|[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | 2 / 2 | 1 | Sawyer | Done |
+|[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | 2 / 2 | 1 | Sawyer | Done |
+|[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) | 3 / 3 | 5 | Alex | Done|
+|[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) | 2 / 2 | 1 | Mike | Done|
+|[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) | 2 / 2 | 3 | Mike | Done|
