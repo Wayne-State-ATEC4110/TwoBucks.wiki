@@ -20,7 +20,7 @@
 |[US24. Update Profile](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/44) | 3 / 5 | 1 | 2 | Frino | Done |
 |[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4) | 3 / 3 | 3 | 3 | Frino | Done |
 |[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5) | 2 / 2 | 4  | 3 | Frino | Done|
-|[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6) | 4 / ? | 5 |  3 | Alex | Development |
+|[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6) | 4 / ? | 5 |  3 | Alex | Done |
 |[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17) | 2 / 2 | 1 | 3 | Sawyer | Done |
 |[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18) | 2 / 2 | 1 | 3 | Sawyer | Done |
 |[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7) | 3 / 3 | 5 | 3 | Alex | Done|
