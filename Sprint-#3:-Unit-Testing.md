@@ -2,7 +2,7 @@
 
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
-![](https://i.imgur.com/vLY6o9j.png)
+![](https://i.imgur.com/G9ja0X1.png)
 
 **[US5. Output Report to Text Document](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/5)** 
 
