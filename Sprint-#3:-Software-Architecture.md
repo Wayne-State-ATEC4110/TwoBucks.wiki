@@ -10,6 +10,8 @@
 
 ### Presentation Layer
 
+* The Menu class would serve as the presentation layer as it handles all the user interface and feature communication logic. It is the first thing that the user will see upon starting the application and how the user will navigates through the application's various capabilities. 
+
 
 ### Business Layer
 
