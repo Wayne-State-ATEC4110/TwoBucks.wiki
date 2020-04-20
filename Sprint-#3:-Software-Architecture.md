@@ -1,4 +1,4 @@
-# Sprint #2: Software Architecture #
+# Sprint #3: Software Architecture #
 
 ## Section 1 - Software Architecture Diagram ##
 
