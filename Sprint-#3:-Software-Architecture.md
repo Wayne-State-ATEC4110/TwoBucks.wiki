@@ -2,6 +2,8 @@
 
 ## Section 1 - Software Architecture Diagram ##
 
+![](https://i.imgur.com/XXCIhcS.png)
+
 ### Software Architecture Diagram
 
 ### Activity Diagram ###
