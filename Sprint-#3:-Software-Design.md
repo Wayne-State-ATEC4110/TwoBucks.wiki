@@ -44,7 +44,7 @@
 
 ## **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40)**
 ### Design Pattern:
-* * Singleton - Only one instance of the DisplayResults class can exist, which is defined in a private constructor and accessed via a method that returns the instance of the class.
+* Singleton - Only one instance of the DisplayResults class can exist, which is defined in a private constructor and accessed via a method that returns the instance of the class.
 ### SOLID principles used:
 * Single Responsibility Principle - The DisplayResults class has one responsibility - to output and compare the user's weekly budgets.
 * Open/Closed Principle - The DisplayResults class is open for extension but closed for modification.
