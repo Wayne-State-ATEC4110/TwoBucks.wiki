@@ -48,6 +48,7 @@ Features/Classes include:
 
 ### Database Layer
 
+The acting database layer component will be the **Users.txt** file where the user specific information is stored and retrieved by the persistence layer.
 
 ## Section 3 - Use Case Diagram ##
 
