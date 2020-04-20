@@ -16,10 +16,10 @@
 
 ## **[US6. Send Report to Email](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/6)**
 ### Design Pattern:
-* 
+* Singleton - Only one instance of the SendEmail class can exist, which is defined in a private constructor and accessed via a method that returns the instance of the class.
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle - The SendEmail class has one responsibility - to send the user's financial reports to their specified email address.
+* Open/Closed Principle - The SendEmail class is open for extension but closed for modification.
 
 ## **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17)**
 ### Design Pattern:
