@@ -29,7 +29,7 @@
 * [Calculate rank based on score tiers](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/182)
 
 ## **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40) Tasks**
-* 
+* [Output User's current, previous, and initial weeks to the console](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/186) 
 
 ## **[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43) Tasks**
-* 
+* [Output User's Score and Rank to the console](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/187)
