@@ -37,10 +37,10 @@
 
 ## **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 ### Design Pattern:
-* 
+* Builder
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle - CalculateScore and CalculateRank each have one responsibility - to calculate the user's score and the rank that goes with their score.
+* Open/Closed Principle - CalculateScore and CalculateRank are open for extension but closed for modification.
 
 ## **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40)**
 ### Design Pattern:
