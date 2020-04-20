@@ -10,13 +10,15 @@
 
 ### Presentation Layer
 
-* The Menu class would serve as the presentation layer as it handles all the user interface and feature communication logic. It is the first thing that the user will see upon starting the application and how the user will navigates through the application's various capabilities. 
+* The **Menu** class would serve as the presentation layer as it handles all the user interface and feature communication logic. It is the first thing that the user will see upon starting the application and how the user will navigates through the application's various capabilities. 
 
 
 ### Business Layer
 
+* The **Main** class would serve as the business layer as it is responsible for executing the rules for prompting the requested features by the user from the presentation layer. 
 
-### Presentation Layer
+
+### Persistence Layer
 
 
 ### Database Layer
