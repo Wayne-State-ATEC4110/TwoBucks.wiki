@@ -6,7 +6,9 @@
 
 ![](https://i.imgur.com/XXCIhcS.png)
 
-### Activity Diagram ###
+### Activity Diagram (Right Click -> Open image in new tab to view) ###
+
+![](https://i.imgur.com/f8JBcRJ.png)
 
 ## Section 2 - Components ##
 
