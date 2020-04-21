@@ -23,4 +23,4 @@
 **[US20. Display Results (Current, Previous, Initial)](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/40)**
 
 **[US23. Display User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/43)**
- 
+ ![](https://i.imgur.com/RD2t6WO.png)
