@@ -1,6 +1,6 @@
 # **Sprint #3: Unit Testing**
 
-** [Travis-CI Page](https://travis-ci.org/github/Wayne-State-ATEC4110/TwoBucks) **
+**[Travis-CI Page](https://travis-ci.org/github/Wayne-State-ATEC4110/TwoBucks)**
 
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
