@@ -12,8 +12,10 @@
 ![](https://i.imgur.com/Pfc5QB4.png)
 
 **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17)**
+![](https://i.imgur.com/jQE1SI8.png)
 
 **[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18)**
+![](https://i.imgur.com/4xSFH5Q.png)
 
 **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 ![](https://i.imgur.com/ViIoXTa.png)
