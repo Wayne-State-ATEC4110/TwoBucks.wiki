@@ -55,11 +55,11 @@
 
 **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17)**
 
-* 
+* The system shall calculate the difference between the user's current week and the previous week
 
 **[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18)**
 
-*   
+* The system shall calculate the difference between the user's current week and the initial week
 
 **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 
