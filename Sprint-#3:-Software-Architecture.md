@@ -53,7 +53,7 @@ Features/Classes include:
 * The acting database layer component will be the **Users.txt** file where the user specific information is stored and retrieved by the persistence layer.
 
 ## Section 3 - Use Case Diagram ##
-
+![](https://i.imgur.com/2LJjZlr.png)
 
 ## Section 4 - Architecture Style ##
 The Software Architecture that our team has decided to implement is the **Layered Architecture**.
