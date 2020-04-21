@@ -12,7 +12,7 @@
 | User Story | Estimation / Actual | Priority | Developer | Status |
 | ---   | ---                 | ---      | ---        | ---    |
 |[US10. Calculate Goals vs Actual Performance](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/16) | 2 /2 | 1 | Frino | Done |
-|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | 4/8 | 1 | Alex | Development|
+|[US14. Progress to Next Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/8) | 4/8 | 1 | Alex | Done|
 |[US17. Add Purchases to Running Budget](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/11) | 2 / 2 | 1 | Sawyer | Done |
 |[US18. Remaining Target Budget Reminder](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/12) | 2 / 3 | 1 | Sawyer | Done |
 |[US19. Display Goals](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/39) | 4/4 | 1 | Alex | Done |
