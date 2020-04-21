@@ -25,15 +25,16 @@
 ### Design Pattern:
 * 
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle (SRP) - The only responsibility is to calculate the difference between the current and previous weeks.
+* Open-Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
+
 
 ## **[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18)**
 ### Design Pattern:
 * 
 ### SOLID principles used:
-* 
-* 
+* Single Responsibility Principle (SRP) - The only responsibility is to calculate the difference between the current and initial weeks.
+* Open-Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
 
 ## **[US13. Calculate User Score and Rank](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/7)**
 ### Design Pattern:
