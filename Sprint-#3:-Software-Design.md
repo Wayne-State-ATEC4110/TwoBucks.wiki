@@ -23,15 +23,14 @@
 
 ## **[US11. Calculate Week vs. Previous Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/17)**
 ### Design Pattern:
-* 
+* Builder- CurrentvsPrevious pulls information from the User class and Budget class. That information is used to establish the difference between the current versus the previous week.
 ### SOLID principles used:
 * Single Responsibility Principle (SRP) - The only responsibility is to calculate the difference between the current and previous weeks.
 * Open-Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
 
-
 ## **[US12. Calculate Week vs. Initial Week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/18)**
 ### Design Pattern:
-* 
+* Builder- CurrentvsInitial pulls information from the User class and Budget class. That information is used to establish the difference between the current versus the initial week.
 ### SOLID principles used:
 * Single Responsibility Principle (SRP) - The only responsibility is to calculate the difference between the current and initial weeks.
 * Open-Closed Principle (OCP) - The class is able to be extended, but is closed for modification.
