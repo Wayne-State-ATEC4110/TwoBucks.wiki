@@ -38,6 +38,7 @@
 | [Bug12. Login Menu ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/155) | 1 / 2 | Sawyer| Done |
 | [Bug13. Email Validation ](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/156) | 1 / 1 | Alex | Done |
 | [Bug14. User Rank displays as Null during first week](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/158) | 1 / 1 | Mike | Done |
+| [Bug15. Intro menu does not allow user to make another selection if profile is not found](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/200) | 1 / 1 | Mike | Done |
 ## **Acceptance Criteria**
 **[US4. Create Organized Data Report](https://github.com/Wayne-State-ATEC4110/TwoBucks/issues/4)**
 
